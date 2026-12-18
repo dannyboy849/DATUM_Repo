@@ -1,0 +1,108 @@
+# ── MPC / simulation settings (loaded as cfg.mpc.*) ──────────────────────────
+
+# ── MPC horizon and timing ──────────────────────────────────────────
+horizon:      25
+n_sim_steps:  500
+max_iter: 60        # cap max iterations
+dt: null            # overridden at runtime by df['dT'].mean()
+
+# MPC input limits. NOTE: overwritten at runtime by the vehicle profile (src/utils/vehicle.py).
+# VTOL inputs are cascaded: [pusher PWM [us], collective lift PWM [us], commanded roll [deg], commanded pitch [deg]]
+u_min: [1000, 1000, -35.0, -15.0]
+u_max: [2000, 2000,  35.0,  25.0]
+
+nominal_frame: heading   # heading = velocities modelled along/across the heading (physics-informed) | ned = plain linear in NED
+
+# learned-residual MPCs (dense + DATUM). rti = residual linearised once per step along the shifted
+# previous solution (real-time iteration, src/control/rti.py), solves at nominal-MPC speed | exact = network inside the NLP
+residual_solver: rti
+exact_reference: true    # also run DATUM with the exact NLP once, to show RTI loses nothing (slow: ~1 s/step)
+rti_iters:       1       # linearisations per control step (1 = classic RTI; more converges to the exact NLP optimum)
+rti_input_jacobian: false # false: residual held fixed in u during the solve (input authority from the nominal only)
+rti_trust:       0.0     # rti trust region: weight on (u - u_lin)^2, scaled per input like R (0 = off)
+observer_gain:   0.3     # offset-free MPC baseline: disturbance-observer filter gain (0..1)
+datum_observer:  true    # DATUM extension: disturbance observer for the bias the residual leaves (chosen on flight 1)
+datum_uncertainty_weights: true  # DATUM extension: tracking weights scaled by its calibrated error (chosen on flight 1)
+datum_variants:  false   # also run the other observer/weights combinations (component ablation)
+dense_matched:   true    # also run the dense residual with DATUM's observer and weights (matched comparison)
+classical_baseline: lqr  # lqr: heading-scheduled LQR, same model + Q/R as the MPCs | pid: B-allocation PID (weak on this model)
+pid_tune:        true    # pid only: grid-search gain multipliers on the nominal design model (never on the evaluation plant)
+
+
+# ── cost function weights ───────────────────────────────────────────
+# Q_weights: per-state tracking penalty (order must match output_vars)
+Q_weights: [40.0, # idx 0 - bar_alt (Altitude)
+            18.0, # idx 1 - bar_cr (Climb Rate)
+            10.0, # idx 2 - x_speed (Horizontal Velocity X)
+            10.0, # idx 3 - y_speed (Horizontal Velocity Y)
+            15.0, # idx 4 - z_speed (Vertical Velocity Z)
+            10.0, # idx 5 - att_act_pitch (Pitch)
+            10.0, # idx 6 - att_act_roll (Roll)
+            1.0,  # idx 7 - yaw_sin (Yaw Orientation)
+            1.0,  # idx 8 - yaw_cos (Yaw Orientation)
+            50.0, # idx 9 - north_pos
+            50.0  # idx 10 - east_pos
+]
+
+R_weight:  0.1    # control effort penalty
+rate_weight: 0.1  # input-rate penalty, per input as rate_weight*(1000/span)^2 (was 1e-4: commands chattered ~15 deg/step)
+
+beta:   0.15     # control effort scale  (β‖u−u_hover‖²_R)
+gamma:  0.01    # energy penalty scale  (γ·P_k)  — set 0 to disable
+mu_bat: 4.0     # SoC risk penalty weight
+mu_state: 0.1   # state constraint proximity penalty weight
+
+
+# ── uncertainty / soft constraint settings ─────────────────────────
+sigma_alpha: 2.0 # confidence multiplier (2 = 95% empirical coverage)
+
+state_error_bounds:
+  - 5.5     # idx 0 - bar_alt
+  - 4.0     # idx 1 - bar_cr
+  - 10.0    # idx 2 - x_speed
+  - 10.0    # idx 3 - y_speed
+  - 10.0    # idx 4 - z_speed
+  - 12.50   # idx 5 - att_act_pitch
+  - 12.50   # idx 6 - att_act_roll
+  - 0.25    # idx 7 - yaw_sin
+  - 0.25    # idx 8 - yaw_cos
+  - 5.0     # idx 9 - north_pos
+  - 5.0     # idx 10 - east_pos
+
+
+# ── VTOL battery model ────────────────────
+battery_ah: 27.0       # rated capacity [2 x 27,0000 mAh]
+v_nominal:   44.4      # nominal pack voltage [V]  (44.4V 12S LiPo)
+
+# soc_min:     0.15       # hard lower SoC limit (15%)
+# soc_rth:     0.25       # return-to-home trigger (25%)
+soc_risk:    0.30      # high-risk penalty threshold (30%)
+
+# ── added for the fair-comparison revision ─────────────────────────
+terminal_cost:     scaled  # scaled: Q_f = terminal_scale * Q | lqr: dare cost-to-go (ill-conditioned here: near-uncontrollable heading)
+terminal_scale:    5.0
+feature_clip:      5.0     # clip standardised NN inputs to +-5 sigma inside MPC and plant
+input_envelope:    false   # true: bound every controller to the training-data range of each input (+ margin)
+envelope_quantile: 0.005   # range = [q, 1-q] quantiles of the training inputs
+envelope_margin:   0.02    # widened by this fraction of the servo span
+lift_schedule:     false   # lift motors at idle when the reference ground speed > fw_speed (on with input_envelope; sitl protocol)
+fw_speed:          15.0    # [m/s] reference ground speed above which the lift motors are held at idle
+plant:             surrogate  # surrogate: learned plant twin of the test maneuver | sitl: ardupilot sitl quadplane (sitl/)
+plant_ground:      true    # surrogate plant: ground contact at the lowest logged altitude of the maneuver
+plant_resid_clip:  4.0     # clip the plant residual to +-4 sigma of its training residuals (no runaway outside the logged data)
+wind_drag_coeff:   0.00115 # cd [1/m] = 0.5*rho*S*CD/m from vehicle AERO_PARAMS at 21 m/s cruise (used only by 'synthetic' scenario)
+wind_preview:      false   # false: wind is an UNKNOWN disturbance for every MPC; true: all MPCs preview it
+wind_hold:         false   # true: the residual networks get the current wind estimate over the horizon (no logged-future preview)
+alt_undershoot:    0.0     # takeoff mitigation: extra weight factor on altitude below the reference (0 = off)
+ground_clearance_m: 0.0    # takeoff mitigation: soft barrier below min(ref, ground + this) [m] (0 = off)
+ground_clearance_weight: 1000.0  # weight of that barrier per m^2
+wind_scenario:     logged  # logged: logged wind only | synthetic: logged wind + extra steady/gust wind through drag (unknown to controllers)
+wind_steady:       9.0     # synthetic only: steady headwind [m/s]
+wind_cross:        3.0     # synthetic only: steady crosswind [m/s]
+wind_gust:         2.5     # synthetic only: gust added over 30-50 % of the window [m/s]
+
+# ── robustness / reporting ─────────────────────────────────────────
+meas_noise_scale:  0.0     # 0 = perfect state; 1 = gps/baro/ahrs-grade noise (see comparison.py)
+noise_seed:        0
+plant_input_gain:  1.0     # plant input authority vs the model (0.8 / 1.2 = +-20 % mismatch)
+make_plots:        true    # experiments.py turns this off

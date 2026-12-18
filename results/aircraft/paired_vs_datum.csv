@@ -1,0 +1,1135 @@
+condition,scenario,baseline,metric,mean_diff,ci,datum_wins,n,p_paired_t
+gate_gain_0.05/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,-39.75622509940345,,0,1,
+gate_gain_0.05/takeoff,logged_wind,GP-MPC,rmse_pos3d,69.72333728904924,,1,1,
+gate_gain_0.05/takeoff,logged_wind,LQR,rmse_pos3d,27.946380740319782,,1,1,
+gate_gain_0.05/takeoff,logged_wind,Linear MPC,rmse_pos3d,-19.207057291487658,,0,1,
+gate_gain_0.05/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,-22.175209787181842,,0,1,
+gate_gain_0.05/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,-28.715397101412165,,0,1,
+gate_gain_0.05/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,-20.333597925455535,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,-39.75622509940345,,0,1,
+gate_gain_0.20/takeoff,logged_wind,GP-MPC,rmse_pos3d,69.72333728904924,,1,1,
+gate_gain_0.20/takeoff,logged_wind,LQR,rmse_pos3d,27.946380740319782,,1,1,
+gate_gain_0.20/takeoff,logged_wind,Linear MPC,rmse_pos3d,-19.207057291487658,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,-22.175209787181842,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,-28.715397101412165,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,-20.333597925455535,,0,1,
+ned_nominal/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,-630.6981562486217,,0,1,
+ned_nominal/takeoff,logged_wind,GP-MPC,rmse_pos3d,-208.93541244923335,,0,1,
+ned_nominal/takeoff,logged_wind,LQR,rmse_pos3d,209.58550360873255,,1,1,
+ned_nominal/takeoff,logged_wind,Linear MPC,rmse_pos3d,-189.62244594422066,,0,1,
+ned_nominal/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,-631.5533089832304,,0,1,
+ned_nominal/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,-232.79026173249952,,0,1,
+ned_nominal/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,-196.17292266623122,,0,1,
+held_plant43/landing,logged_wind,Dense + observer + weights,rmse_pos3d,-15.319286342834978,,0,1,
+held_plant43/landing,logged_wind,GP-MPC,rmse_pos3d,0.2974400673134383,,1,1,
+held_plant43/landing,logged_wind,LQR,rmse_pos3d,-21.783132032153105,,0,1,
+held_plant43/landing,logged_wind,Linear MPC,rmse_pos3d,10.409181109192563,,1,1,
+held_plant43/landing,logged_wind,Linear MPC + MLP,rmse_pos3d,-14.440082203673214,,0,1,
+held_plant43/landing,logged_wind,Offset-free MPC,rmse_pos3d,26.431060850242655,,1,1,
+held_plant43/landing,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,11.28677371307204,,1,1,
+held_plant43/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,-114.50855425856389,,0,1,
+held_plant43/takeoff,logged_wind,GP-MPC,rmse_pos3d,103.77557263085794,,1,1,
+held_plant43/takeoff,logged_wind,LQR,rmse_pos3d,-258.31070471902996,,0,1,
+held_plant43/takeoff,logged_wind,Linear MPC,rmse_pos3d,86.9849183367188,,1,1,
+held_plant43/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,-26.561125361262043,,0,1,
+held_plant43/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,75.84611091805425,,1,1,
+held_plant43/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,89.34069545913712,,1,1,
+held_plant44/landing,logged_wind,Dense + observer + weights,rmse_pos3d,13.381246491657928,,1,1,
+held_plant44/landing,logged_wind,GP-MPC,rmse_pos3d,108.85080540384091,,1,1,
+held_plant44/landing,logged_wind,LQR,rmse_pos3d,0.7624513288899859,,1,1,
+held_plant44/landing,logged_wind,Linear MPC,rmse_pos3d,-0.6701729294940737,,0,1,
+held_plant44/landing,logged_wind,Linear MPC + MLP,rmse_pos3d,23.77697046789772,,1,1,
+held_plant44/landing,logged_wind,Offset-free MPC,rmse_pos3d,6.754341853225499,,1,1,
+held_plant44/landing,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,-1.2048559004181936,,0,1,
+held_plant44/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,291.60074669733285,,1,1,
+held_plant44/takeoff,logged_wind,GP-MPC,rmse_pos3d,18.300171700234046,,1,1,
+held_plant44/takeoff,logged_wind,LQR,rmse_pos3d,168.7213381019992,,1,1,
+held_plant44/takeoff,logged_wind,Linear MPC,rmse_pos3d,35.321234344750536,,1,1,
+held_plant44/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,-13.75831998839979,,0,1,
+held_plant44/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,-31.102493908289404,,0,1,
+held_plant44/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,36.05435005598113,,1,1,
+held_plant45/landing,logged_wind,Dense + observer + weights,rmse_pos3d,-61.63256765607156,,0,1,
+held_plant45/landing,logged_wind,GP-MPC,rmse_pos3d,-70.83015066256957,,0,1,
+held_plant45/landing,logged_wind,LQR,rmse_pos3d,-77.18200537647203,,0,1,
+held_plant45/landing,logged_wind,Linear MPC,rmse_pos3d,44.10606471613673,,1,1,
+held_plant45/landing,logged_wind,Linear MPC + MLP,rmse_pos3d,-92.63066344688718,,0,1,
+held_plant45/landing,logged_wind,Offset-free MPC,rmse_pos3d,64.85295984648783,,1,1,
+held_plant45/landing,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,41.81074277532744,,1,1,
+held_plant45/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,285.72312077197927,,1,1,
+held_plant45/takeoff,logged_wind,GP-MPC,rmse_pos3d,68.20263827153533,,1,1,
+held_plant45/takeoff,logged_wind,LQR,rmse_pos3d,1116.5677115581498,,1,1,
+held_plant45/takeoff,logged_wind,Linear MPC,rmse_pos3d,-48.61117499174982,,0,1,
+held_plant45/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,205.09328980713434,,1,1,
+held_plant45/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,190.06970176531104,,1,1,
+held_plant45/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,-39.030898652663026,,0,1,
+held_plant46/landing,logged_wind,Dense + observer + weights,rmse_pos3d,-0.21193640902836153,,0,1,
+held_plant46/landing,logged_wind,GP-MPC,rmse_pos3d,8.663186006008157,,1,1,
+held_plant46/landing,logged_wind,LQR,rmse_pos3d,5.088182486502694,,1,1,
+held_plant46/landing,logged_wind,Linear MPC,rmse_pos3d,2.6498183410619154,,1,1,
+held_plant46/landing,logged_wind,Linear MPC + MLP,rmse_pos3d,1.1389817318897784,,1,1,
+held_plant46/landing,logged_wind,Offset-free MPC,rmse_pos3d,0.7997366827884775,,1,1,
+held_plant46/landing,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,2.140537897406535,,1,1,
+held_plant46/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,116.57468915637854,,1,1,
+held_plant46/takeoff,logged_wind,GP-MPC,rmse_pos3d,10.00423836715521,,1,1,
+held_plant46/takeoff,logged_wind,LQR,rmse_pos3d,344.87602053688744,,1,1,
+held_plant46/takeoff,logged_wind,Linear MPC,rmse_pos3d,78.71180601147644,,1,1,
+held_plant46/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,303.1280613963303,,1,1,
+held_plant46/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,36.839140468310504,,1,1,
+held_plant46/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,74.56634511491272,,1,1,
+main/landing,alt_k1,Dense + observer + weights,rmse_pos3d,10.413634363333594,30.047157229222478,2,5,0.3904152662641152
+main/landing,alt_k1,GP-MPC,rmse_pos3d,14.535498219067453,2.327976762625807,5,5,6.498551259094991e-05
+main/landing,alt_k1,LQR,rmse_pos3d,-0.3912735410953914,2.327976762625807,2,5,0.6650330716728027
+main/landing,alt_k1,Linear MPC,rmse_pos3d,7.381860636359032,2.327976762625807,5,5,0.0009183018671687301
+main/landing,alt_k1,Linear MPC + MLP,rmse_pos3d,14.48942911517118,23.33556444304917,3,5,0.1598115648698776
+main/landing,alt_k1,Offset-free MPC,rmse_pos3d,0.09713603535588718,2.327976762625807,2,5,0.9133556267476963
+main/landing,alt_k1,Uncertainty-Aware MPC,rmse_pos3d,4.094211261376745,2.327976762625807,5,5,0.008143384291374196
+main/landing,alt_k2,Dense + observer + weights,rmse_pos3d,5.639654102349047,22.569164414581316,2,5,0.5259992564810779
+main/landing,alt_k2,GP-MPC,rmse_pos3d,11.811850007455988,2.98932131240298,5,5,0.0003922225005617801
+main/landing,alt_k2,LQR,rmse_pos3d,-2.2769976226941098,2.98932131240298,1,5,0.10193198106981284
+main/landing,alt_k2,Linear MPC,rmse_pos3d,11.88722403337392,2.98932131240298,5,5,0.00038262838493201273
+main/landing,alt_k2,Linear MPC + MLP,rmse_pos3d,9.808001476723396,18.403817343226585,3,5,0.21306038376070716
+main/landing,alt_k2,Offset-free MPC,rmse_pos3d,1.746141343459454,2.98932131240298,4,5,0.18016598528946853
+main/landing,alt_k2,Uncertainty-Aware MPC,rmse_pos3d,6.520348992303331,2.98932131240298,5,5,0.0037524186196926028
+main/landing,alt_symmetric,Dense + observer + weights,rmse_pos3d,8.051080152763546,14.446937084444768,3,5,0.19670604486199744
+main/landing,alt_symmetric,GP-MPC,rmse_pos3d,20.099470770349967,1.5242211714160565,5,5,3.322702801875645e-06
+main/landing,alt_symmetric,LQR,rmse_pos3d,0.8503393809128305,1.5242211714160565,4,5,0.19632085588416034
+main/landing,alt_symmetric,Linear MPC,rmse_pos3d,6.41420926119225,1.5242211714160565,5,5,0.00030682965358785343
+main/landing,alt_symmetric,Linear MPC + MLP,rmse_pos3d,19.126067385750076,29.026957341201758,4,5,0.14132278876764393
+main/landing,alt_symmetric,Offset-free MPC,rmse_pos3d,2.522995136882392,1.5242211714160565,5,5,0.010062989364865074
+main/landing,alt_symmetric,Uncertainty-Aware MPC,rmse_pos3d,5.559004503515,1.5242211714160565,5,5,0.0005353978048909111
+main/landing,components,DATUM (residual only),rmse_pos3d,8.447473636221446,5.268904861680591,5,5,0.011234665319886449
+main/landing,components,DATUM + observer only,rmse_pos3d,2.8409060636846624,0.5406615347560113,5,5,0.0001284064262076911
+main/landing,components,DATUM + weights only,rmse_pos3d,4.813354088291787,4.939109050131071,5,5,0.053772998461095005
+main/landing,components,Dense + observer + weights,rmse_pos3d,2.4881568885023038,23.416061383841075,3,5,0.7826568011218042
+main/landing,components,GP-MPC,rmse_pos3d,6.995907367253214,5.115113504674887,5,5,0.019147676542328473
+main/landing,components,LQR,rmse_pos3d,-7.645175506754032,5.115113504674887,0,5,0.014263248800841127
+main/landing,components,Linear MPC,rmse_pos3d,13.91776576267078,5.115113504674887,5,5,0.0016452615427430463
+main/landing,components,Linear MPC + MLP,rmse_pos3d,5.57066020894218,23.038800898211946,3,5,0.5387869944028755
+main/landing,components,Offset-free MPC,rmse_pos3d,8.009986581975813,5.115113504674887,5,5,0.012178473317386541
+main/landing,components,Uncertainty-Aware MPC,rmse_pos3d,7.685378772932762,5.115113504674887,5,5,0.014013442227328725
+main/landing,horizon_10,Dense + observer + weights,rmse_pos3d,50.20855895041783,95.37596155571369,3,5,0.21765797686589258
+main/landing,horizon_10,GP-MPC,rmse_pos3d,114.43756254606338,6.721142170182544,5,5,1.1978387230721763e-06
+main/landing,horizon_10,LQR,rmse_pos3d,-35.512350976479745,6.721142170182552,0,5,0.00012563602522804073
+main/landing,horizon_10,Linear MPC,rmse_pos3d,58.37360502621184,6.721142170182555,5,5,1.754438688019207e-05
+main/landing,horizon_10,Linear MPC + MLP,rmse_pos3d,56.371889830985594,100.94846234896505,3,5,0.1959751198320288
+main/landing,horizon_10,Offset-free MPC,rmse_pos3d,63.594773436942475,6.721142170182548,5,5,1.2476646480522053e-05
+main/landing,horizon_10,Uncertainty-Aware MPC,rmse_pos3d,33.64430975750007,6.721142170182552,5,5,0.0001554097617987263
+main/landing,horizon_40,Dense + observer + weights,rmse_pos3d,0.468932949652884,8.80013164614776,3,5,0.8895417094158907
+main/landing,horizon_40,GP-MPC,rmse_pos3d,14.327889646879663,4.487159122915964,5,5,0.0008940948715928738
+main/landing,horizon_40,LQR,rmse_pos3d,5.4995966015592685,4.487159122915964,5,5,0.027204708054533917
+main/landing,horizon_40,Linear MPC,rmse_pos3d,9.441848076792741,4.487159122915964,5,5,0.0042800751398371405
+main/landing,horizon_40,Linear MPC + MLP,rmse_pos3d,3.3744818508472427,11.395679585272974,3,5,0.4571691108399786
+main/landing,horizon_40,Offset-free MPC,rmse_pos3d,13.585921645772263,4.487159122915964,5,5,0.0010960360073294176
+main/landing,horizon_40,Uncertainty-Aware MPC,rmse_pos3d,8.909189759352099,4.487159122915964,5,5,0.005284330538944851
+main/landing,input_envelope,Dense + observer + weights,rmse_pos3d,19.681073532886714,33.11410204410769,4,5,0.174255927478358
+main/landing,input_envelope,GP-MPC,rmse_pos3d,30.370592988833067,3.582232718935416,5,5,1.9310326553049785e-05
+main/landing,input_envelope,LQR,rmse_pos3d,-13.111206293233888,3.5822327189354177,0,5,0.0005280921071229742
+main/landing,input_envelope,Linear MPC,rmse_pos3d,23.34440661432791,3.5822327189354177,5,5,5.486380453681582e-05
+main/landing,input_envelope,Linear MPC + MLP,rmse_pos3d,19.707446387794004,29.922308037787396,4,5,0.1414533628470838
+main/landing,input_envelope,Offset-free MPC,rmse_pos3d,14.284074499974148,3.582232718935417,5,5,0.0003785656920107388
+main/landing,input_envelope,Uncertainty-Aware MPC,rmse_pos3d,17.33297035424608,3.5822327189354177,5,5,0.00017760016932769694
+main/landing,input_jacobian,Dense + observer + weights,rmse_pos3d,-50.21586997004303,87.88170078701043,0,5,0.18781987289965826
+main/landing,input_jacobian,GP-MPC,rmse_pos3d,-28.042408748423277,86.67538297484214,4,5,0.41982274108620155
+main/landing,input_jacobian,LQR,rmse_pos3d,-45.65013756313637,86.67538297484211,0,5,0.21747832876293924
+main/landing,input_jacobian,Linear MPC,rmse_pos3d,-24.08719629371156,86.67538297484211,4,5,0.48341605547004
+main/landing,input_jacobian,Linear MPC + MLP,rmse_pos3d,-44.04721017093691,79.57834231026328,0,5,0.1991571924544738
+main/landing,input_jacobian,Offset-free MPC,rmse_pos3d,-29.994975474406534,86.67538297484214,3,5,0.3910532920834726
+main/landing,input_jacobian,Uncertainty-Aware MPC,rmse_pos3d,-30.319583283449578,86.67538297484211,3,5,0.3864364593073169
+main/landing,logged_wind,Dense + observer + weights,rmse_pos3d,2.4881568885023038,23.416061383841075,3,5,0.7826568011218042
+main/landing,logged_wind,GP-MPC,rmse_pos3d,6.995907367253214,5.115113504674887,5,5,0.019147676542328473
+main/landing,logged_wind,LQR,rmse_pos3d,-7.645175506754032,5.115113504674887,0,5,0.014263248800841127
+main/landing,logged_wind,Linear MPC,rmse_pos3d,13.91776576267078,5.115113504674887,5,5,0.0016452615427430463
+main/landing,logged_wind,Linear MPC + MLP,rmse_pos3d,5.57066020894218,23.038800898211946,3,5,0.5387869944028755
+main/landing,logged_wind,Offset-free MPC,rmse_pos3d,8.009986581975813,5.115113504674887,5,5,0.012178473317386541
+main/landing,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,7.685378772932762,5.115113504674887,5,5,0.014013442227328725
+main/landing,mismatch_0.8,Dense + observer + weights,rmse_pos3d,1.747980728168796,22.97987110050051,2,5,0.8430605424249097
+main/landing,mismatch_0.8,GP-MPC,rmse_pos3d,28.515404369476414,7.323518781172101,5,5,0.000415316718768818
+main/landing,mismatch_0.8,LQR,rmse_pos3d,-8.322605098177345,7.323518781172101,0,5,0.034341570044126316
+main/landing,mismatch_0.8,Linear MPC,rmse_pos3d,24.27470154085762,7.323518781172101,5,5,0.000774503129073924
+main/landing,mismatch_0.8,Linear MPC + MLP,rmse_pos3d,10.6171002866008,29.952861929143882,3,5,0.38076436537614466
+main/landing,mismatch_0.8,Offset-free MPC,rmse_pos3d,9.259350987901788,7.323518781172101,5,5,0.024664207742249693
+main/landing,mismatch_0.8,Uncertainty-Aware MPC,rmse_pos3d,18.3572068518718,7.323518781172101,5,5,0.0022403446069144896
+main/landing,mismatch_1.2,Dense + observer + weights,rmse_pos3d,0.1588315522743219,19.346909147886837,2,5,0.9829065967355527
+main/landing,mismatch_1.2,GP-MPC,rmse_pos3d,0.7019723719801618,5.679017470320657,2,5,0.748733236702058
+main/landing,mismatch_1.2,LQR,rmse_pos3d,-5.889468083607198,5.679017470320657,0,5,0.04504330538705156
+main/landing,mismatch_1.2,Linear MPC,rmse_pos3d,3.3009591018489353,5.679017470320657,4,5,0.18186437252565174
+main/landing,mismatch_1.2,Linear MPC + MLP,rmse_pos3d,0.832274768285086,13.087975649057014,2,5,0.8684357030444692
+main/landing,mismatch_1.2,Offset-free MPC,rmse_pos3d,1.5927173452121082,5.679017470320657,2,5,0.47966591715781626
+main/landing,mismatch_1.2,Uncertainty-Aware MPC,rmse_pos3d,-0.7133619981490504,5.679017470320657,2,5,0.7448537668034617
+main/landing,noise,Dense + observer + weights,rmse_pos3d,3.1749089954867054,21.334926359388458,3,5,0.7006705908449097
+main/landing,noise,GP-MPC,rmse_pos3d,7.7728703777444625,3.228661071261708,5,5,0.002604852013919337
+main/landing,noise,LQR,rmse_pos3d,-5.145106416118987,3.228661071261708,0,5,0.011471082996808398
+main/landing,noise,Linear MPC,rmse_pos3d,13.75635054923172,3.228661071261708,5,5,0.0002923211949983419
+main/landing,noise,Linear MPC + MLP,rmse_pos3d,5.615339973760644,21.114506671501342,3,5,0.5012574541399307
+main/landing,noise,Offset-free MPC,rmse_pos3d,6.915424332749796,3.228661071261708,5,5,0.004011196919512179
+main/landing,noise,Uncertainty-Aware MPC,rmse_pos3d,9.414466987020583,3.228661071261708,5,5,0.001265231661658355
+main/landing,wind_0,Dense + observer + weights,rmse_pos3d,2.3766862940506526,23.539018236162587,3,5,0.7931237018819896
+main/landing,wind_0,GP-MPC,rmse_pos3d,7.832204233510088,5.17508312644773,5,5,0.0136738275815413
+main/landing,wind_0,LQR,rmse_pos3d,-7.731338288628296,5.17508312644773,0,5,0.014284803297669896
+main/landing,wind_0,Linear MPC,rmse_pos3d,14.195534018202059,5.1750831264477295,5,5,0.0015955823508554457
+main/landing,wind_0,Linear MPC + MLP,rmse_pos3d,5.596934719068195,23.552718297363214,3,5,0.545449686785647
+main/landing,wind_0,Offset-free MPC,rmse_pos3d,7.79813092748049,5.17508312644773,5,5,0.01387662981623922
+main/landing,wind_0,Uncertainty-Aware MPC,rmse_pos3d,7.741512654094454,5.17508312644773,5,5,0.014221701775022988
+main/landing,wind_10,Dense + observer + weights,rmse_pos3d,-0.0693111577869601,19.05867427941185,2,5,0.9924272852888404
+main/landing,wind_10,GP-MPC,rmse_pos3d,7.202455686544596,4.0764175973591605,5,5,0.00801177538631567
+main/landing,wind_10,LQR,rmse_pos3d,-8.834794796835155,4.0764175973591605,0,5,0.0038416018179511092
+main/landing,wind_10,Linear MPC,rmse_pos3d,19.854817384939246,4.0764175973591605,5,5,0.00017305230852437292
+main/landing,wind_10,Linear MPC + MLP,rmse_pos3d,1.4162911628916752,20.36484228819643,2,5,0.8562962006028882
+main/landing,wind_10,Offset-free MPC,rmse_pos3d,8.218099348940518,4.0764175973591605,5,5,0.005000733543793442
+main/landing,wind_10,Uncertainty-Aware MPC,rmse_pos3d,10.0029858656899,4.0764175973591605,5,5,0.0024257984568428507
+main/landing,wind_15,Dense + observer + weights,rmse_pos3d,1.3073611997317247,14.538860472632155,2,5,0.8151451111084904
+main/landing,wind_15,GP-MPC,rmse_pos3d,14.12880397512418,2.9506758034316465,5,5,0.00018503465457737653
+main/landing,wind_15,LQR,rmse_pos3d,-7.459922726346486,2.9506758034316465,0,5,0.002169470792660235
+main/landing,wind_15,Linear MPC,rmse_pos3d,17.187023082357435,2.9506758034316474,5,5,8.552406273140896e-05
+main/landing,wind_15,Linear MPC + MLP,rmse_pos3d,-3.135417453770259,3.6682259135328,1,5,0.07655639722634955
+main/landing,wind_15,Offset-free MPC,rmse_pos3d,2.1634256930617743,2.9506758034316465,5,5,0.11148987554825388
+main/landing,wind_15,Uncertainty-Aware MPC,rmse_pos3d,10.869641534484494,2.9506758034316474,5,5,0.0005150355731482684
+main/landing,wind_5,Dense + observer + weights,rmse_pos3d,1.6090568942146013,21.4314716466884,3,5,0.8450594574781252
+main/landing,wind_5,GP-MPC,rmse_pos3d,7.323115847922355,4.848363090539174,5,5,0.013766233670446005
+main/landing,wind_5,LQR,rmse_pos3d,-7.260080460028226,4.848363090539174,0,5,0.014173504700826086
+main/landing,wind_5,Linear MPC,rmse_pos3d,14.377239041200358,4.848363090539174,5,5,0.001186653928327498
+main/landing,wind_5,Linear MPC + MLP,rmse_pos3d,7.116757844947074,26.720824947358743,3,5,0.500666933424574
+main/landing,wind_5,Offset-free MPC,rmse_pos3d,8.040344796859639,4.848363090539174,5,5,0.009998055191232594
+main/landing,wind_5,Uncertainty-Aware MPC,rmse_pos3d,7.817727719218975,4.848363090539174,5,5,0.0110163171359058
+main/landing,wind_preview,Dense + observer + weights,rmse_pos3d,3.203973458044075,22.931771944116,3,5,0.7178358399537649
+main/landing,wind_preview,GP-MPC,rmse_pos3d,7.182851755252829,5.145802977191245,5,5,0.017908886077757438
+main/landing,wind_preview,LQR,rmse_pos3d,-7.635046602694549,5.145802977191245,0,5,0.014618045029399169
+main/landing,wind_preview,Linear MPC,rmse_pos3d,13.927894666730262,5.145802977191245,5,5,0.0016782651122818541
+main/landing,wind_preview,Linear MPC + MLP,rmse_pos3d,5.8206886839191645,22.96881910988106,3,5,0.5204814005750721
+main/landing,wind_preview,Offset-free MPC,rmse_pos3d,8.020115486035296,5.145802977191245,5,5,0.01237604159763309
+main/landing,wind_preview,Uncertainty-Aware MPC,rmse_pos3d,7.695507676992245,5.145802977191245,5,5,0.014235421378139108
+plant43/landing,logged_wind,Dense + observer + weights,rmse_pos3d,-3.0833736907842173,,0,1,
+plant43/landing,logged_wind,GP-MPC,rmse_pos3d,10.397908407094157,,1,1,
+plant43/landing,logged_wind,LQR,rmse_pos3d,-14.948008849522202,,0,1,
+plant43/landing,logged_wind,Linear MPC,rmse_pos3d,19.362462366199715,,1,1,
+plant43/landing,logged_wind,Linear MPC + MLP,rmse_pos3d,-0.7183779764238984,,0,1,
+plant43/landing,logged_wind,Offset-free MPC,rmse_pos3d,33.75991553464125,,1,1,
+plant43/landing,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,19.888636410872813,,1,1,
+plant43/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,95.52912862579973,,1,1,
+plant43/takeoff,logged_wind,GP-MPC,rmse_pos3d,195.11648466356525,,1,1,
+plant43/takeoff,logged_wind,LQR,rmse_pos3d,-46.516170463634126,,0,1,
+plant43/takeoff,logged_wind,Linear MPC,rmse_pos3d,205.42357851074047,,1,1,
+plant43/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,181.69995142332942,,1,1,
+plant43/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,280.74134110117024,,1,1,
+plant43/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,193.53756664533734,,1,1,
+plant44/landing,logged_wind,Dense + observer + weights,rmse_pos3d,16.54683966881649,,1,1,
+plant44/landing,logged_wind,GP-MPC,rmse_pos3d,57.9459829051745,,1,1,
+plant44/landing,logged_wind,LQR,rmse_pos3d,4.5982943417759525,,1,1,
+plant44/landing,logged_wind,Linear MPC,rmse_pos3d,3.541028823861632,,1,1,
+plant44/landing,logged_wind,Linear MPC + MLP,rmse_pos3d,23.510036577772333,,1,1,
+plant44/landing,logged_wind,Offset-free MPC,rmse_pos3d,4.969388143078284,,1,1,
+plant44/landing,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,0.7524439054470289,,1,1,
+plant44/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,193.03397068146657,,1,1,
+plant44/takeoff,logged_wind,GP-MPC,rmse_pos3d,-62.61802980784029,,0,1,
+plant44/takeoff,logged_wind,LQR,rmse_pos3d,156.9237423870749,,1,1,
+plant44/takeoff,logged_wind,Linear MPC,rmse_pos3d,79.82521526150711,,1,1,
+plant44/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,10.300581234081932,,1,1,
+plant44/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,-53.699566650338056,,0,1,
+plant44/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,-46.260549659519796,,0,1,
+plant45/landing,logged_wind,Dense + observer + weights,rmse_pos3d,21.236151496993386,,1,1,
+plant45/landing,logged_wind,GP-MPC,rmse_pos3d,-55.721252311935444,,0,1,
+plant45/landing,logged_wind,LQR,rmse_pos3d,5.295415713955521,,1,1,
+plant45/landing,logged_wind,Linear MPC,rmse_pos3d,-25.190758597087566,,0,1,
+plant45/landing,logged_wind,Linear MPC + MLP,rmse_pos3d,-0.6958068337265786,,0,1,
+plant45/landing,logged_wind,Offset-free MPC,rmse_pos3d,-17.34256645240049,,0,1,
+plant45/landing,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,-27.584797651083647,,0,1,
+plant45/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,255.74567400616792,,1,1,
+plant45/takeoff,logged_wind,GP-MPC,rmse_pos3d,-56.20703325309408,,0,1,
+plant45/takeoff,logged_wind,LQR,rmse_pos3d,1084.6425976053986,,1,1,
+plant45/takeoff,logged_wind,Linear MPC,rmse_pos3d,-68.08776263291936,,0,1,
+plant45/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,113.29472908394058,,1,1,
+plant45/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,138.82076805650843,,1,1,
+plant45/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,-63.893820869167314,,0,1,
+plant46/landing,logged_wind,Dense + observer + weights,rmse_pos3d,-0.2687425079191059,,0,1,
+plant46/landing,logged_wind,GP-MPC,rmse_pos3d,17.823620755064944,,1,1,
+plant46/landing,logged_wind,LQR,rmse_pos3d,4.7988564721609315,,1,1,
+plant46/landing,logged_wind,Linear MPC,rmse_pos3d,2.1033231342122494,,1,1,
+plant46/landing,logged_wind,Linear MPC + MLP,rmse_pos3d,0.8757861179703026,,1,1,
+plant46/landing,logged_wind,Offset-free MPC,rmse_pos3d,0.7459619243901825,,1,1,
+plant46/landing,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,1.801351170662754,,1,1,
+plant46/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,127.38684816105034,,1,1,
+plant46/takeoff,logged_wind,GP-MPC,rmse_pos3d,12.14681266881884,,1,1,
+plant46/takeoff,logged_wind,LQR,rmse_pos3d,345.0393412252286,,1,1,
+plant46/takeoff,logged_wind,Linear MPC,rmse_pos3d,78.2023748366865,,1,1,
+plant46/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,318.3616675877442,,1,1,
+plant46/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,35.69842920608406,,1,1,
+plant46/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,74.11627130224174,,1,1,
+main/takeoff,alt_k1,Dense + observer + weights,rmse_pos3d,126.69395557928422,200.45059687596574,4,5,0.1541424397209693
+main/takeoff,alt_k1,GP-MPC,rmse_pos3d,48.7074902752761,52.40352436643555,5,5,0.06128719374910613
+main/takeoff,alt_k1,LQR,rmse_pos3d,23.615657556435696,52.40352436643555,3,5,0.2790434548740295
+main/takeoff,alt_k1,Linear MPC,rmse_pos3d,-27.96900097583663,52.40352436643555,2,5,0.2125082994243561
+main/takeoff,alt_k1,Linear MPC + MLP,rmse_pos3d,83.6215876741193,54.57326931223593,5,5,0.01311308767080368
+main/takeoff,alt_k1,Offset-free MPC,rmse_pos3d,-34.99854364535938,52.40352436643555,1,5,0.1373047422166908
+main/takeoff,alt_k1,Uncertainty-Aware MPC,rmse_pos3d,-28.04490043706661,52.40352436643555,2,5,0.2115007305430796
+main/takeoff,alt_k2,Dense + observer + weights,rmse_pos3d,83.24209974065424,183.22337665181539,4,5,0.2757158644490107
+main/takeoff,alt_k2,GP-MPC,rmse_pos3d,50.138634664248514,23.36651962191676,5,5,0.003984843415175308
+main/takeoff,alt_k2,LQR,rmse_pos3d,51.05503922702337,23.36651962191676,5,5,0.003728818526270931
+main/takeoff,alt_k2,Linear MPC,rmse_pos3d,0.01206138376517174,23.36651962191676,2,5,0.9989251366015628
+main/takeoff,alt_k2,Linear MPC + MLP,rmse_pos3d,83.04932597138398,101.61919722572951,4,5,0.08581498992406321
+main/takeoff,alt_k2,Offset-free MPC,rmse_pos3d,-8.401461110183405,23.36651962191676,2,5,0.3746425001181151
+main/takeoff,alt_k2,Uncertainty-Aware MPC,rmse_pos3d,-0.3105821557992954,23.36651962191676,2,5,0.97232997002519
+main/takeoff,alt_symmetric,Dense + observer + weights,rmse_pos3d,42.64898489686169,193.88669376643514,3,5,0.5743769589058033
+main/takeoff,alt_symmetric,GP-MPC,rmse_pos3d,73.68863070477755,72.56508862673111,5,5,0.04785566617018544
+main/takeoff,alt_symmetric,LQR,rmse_pos3d,-18.681434802465386,72.56508862673113,1,5,0.5142451445939279
+main/takeoff,alt_symmetric,Linear MPC,rmse_pos3d,61.15848862648907,72.56508862673113,4,5,0.07937730562469765
+main/takeoff,alt_symmetric,Linear MPC + MLP,rmse_pos3d,18.437114703888497,109.83573775314144,2,5,0.6654229079308721
+main/takeoff,alt_symmetric,Offset-free MPC,rmse_pos3d,74.04304502364212,72.56508862673113,5,5,0.04720152891598814
+main/takeoff,alt_symmetric,Uncertainty-Aware MPC,rmse_pos3d,63.61907751392213,72.56508862673113,5,5,0.07165860798683078
+main/takeoff,components,DATUM (residual only),rmse_pos3d,13.97753615734528,10.397521551859876,5,5,0.020254257711675168
+main/takeoff,components,DATUM + observer only,rmse_pos3d,0.3439203413928169,0.712405417152053,3,5,0.2511966316632184
+main/takeoff,components,DATUM + weights only,rmse_pos3d,13.403791203210748,10.023934890668757,5,5,0.02060712861577569
+main/takeoff,components,Dense + observer + weights,rmse_pos3d,112.0531620671165,248.21822671362034,4,5,0.27833318718871114
+main/takeoff,components,GP-MPC,rmse_pos3d,88.71606426434008,23.740854245158047,5,5,0.00048723875350542746
+main/takeoff,components,LQR,rmse_pos3d,46.939107715610604,23.740854245158047,5,5,0.005365222875580289
+main/takeoff,components,Linear MPC,rmse_pos3d,-0.21433031619683335,23.740854245158047,3,5,0.9812033360228516
+main/takeoff,components,Linear MPC + MLP,rmse_pos3d,67.25113137282716,111.88761306049018,4,5,0.17047934791840458
+main/takeoff,components,Offset-free MPC,rmse_pos3d,-9.72267012612134,23.740854245158047,2,5,0.31901177573386524
+main/takeoff,components,Uncertainty-Aware MPC,rmse_pos3d,-1.340870950164711,23.740854245158047,3,5,0.8829895208885835
+main/takeoff,horizon_10,Dense + observer + weights,rmse_pos3d,-3.1454101296810677,29.73333253592303,2,5,0.7835868437253419
+main/takeoff,horizon_10,GP-MPC,rmse_pos3d,3.976927990090246,6.9852912027539,3,5,0.18909914669946826
+main/takeoff,horizon_10,LQR,rmse_pos3d,-79.53098176669056,6.9852912027539,0,5,5.968919179335546e-06
+main/takeoff,horizon_10,Linear MPC,rmse_pos3d,19.63435532808765,6.9852912027539,5,5,0.0014546619747581805
+main/takeoff,horizon_10,Linear MPC + MLP,rmse_pos3d,35.12236580421912,87.49380633795454,4,5,0.3274946272357951
+main/takeoff,horizon_10,Offset-free MPC,rmse_pos3d,5.163965754634205,6.9852912027539,3,5,0.10937661274830765
+main/takeoff,horizon_10,Uncertainty-Aware MPC,rmse_pos3d,18.994958760822158,6.9852912027539,5,5,0.0016489957350011783
+main/takeoff,horizon_40,Dense + observer + weights,rmse_pos3d,54.992368987296096,536.9616964477242,2,5,0.7902575741080531
+main/takeoff,horizon_40,GP-MPC,rmse_pos3d,74.73336372476402,176.375407823471,4,5,0.30465445842363625
+main/takeoff,horizon_40,LQR,rmse_pos3d,-66.47265433034231,176.37540782347094,2,5,0.35444305126318454
+main/takeoff,horizon_40,Linear MPC,rmse_pos3d,40.7421905653398,176.375407823471,3,5,0.5561980468058302
+main/takeoff,horizon_40,Linear MPC + MLP,rmse_pos3d,80.69401192596426,501.4917262861332,3,5,0.6781752261969047
+main/takeoff,horizon_40,Offset-free MPC,rmse_pos3d,44.293333099920005,176.375407823471,3,5,0.524046006341959
+main/takeoff,horizon_40,Uncertainty-Aware MPC,rmse_pos3d,39.81307629389448,176.375407823471,3,5,0.5648318838560213
+main/takeoff,input_envelope,Dense + observer + weights,rmse_pos3d,84.89862301657332,188.9575726626396,4,5,0.28027731870862876
+main/takeoff,input_envelope,GP-MPC,rmse_pos3d,141.61624334349503,43.80807472106845,5,5,0.0008527978049633307
+main/takeoff,input_envelope,LQR,rmse_pos3d,12.124844944900676,43.808074721068465,3,5,0.4850806016936946
+main/takeoff,input_envelope,Linear MPC,rmse_pos3d,-5.971299790533462,43.808074721068465,2,5,0.7243279319504061
+main/takeoff,input_envelope,Linear MPC + MLP,rmse_pos3d,95.9607326892038,119.83307516117526,5,5,0.0902763883673847
+main/takeoff,input_envelope,Offset-free MPC,rmse_pos3d,-27.28018311231076,43.808074721068465,1,5,0.1588777335194372
+main/takeoff,input_envelope,Uncertainty-Aware MPC,rmse_pos3d,-7.365202506936922,43.808074721068465,2,5,0.6649422291346447
+main/takeoff,input_jacobian,Dense + observer + weights,rmse_pos3d,-67.40210356033143,130.1051194146313,2,5,0.22372012055701496
+main/takeoff,input_jacobian,GP-MPC,rmse_pos3d,156.17089940213629,156.7210188591416,4,5,0.050501505571446295
+main/takeoff,input_jacobian,LQR,rmse_pos3d,-56.563981495781874,156.72101885914162,2,5,0.37300947006499874
+main/takeoff,input_jacobian,Linear MPC,rmse_pos3d,-103.71741952758933,156.7210188591416,1,5,0.1400133014766703
+main/takeoff,input_jacobian,Linear MPC + MLP,rmse_pos3d,-79.2361211644108,144.92221616669786,2,5,0.20361913147003596
+main/takeoff,input_jacobian,Offset-free MPC,rmse_pos3d,-113.22575933751382,156.72101885914162,1,5,0.1153384962941285
+main/takeoff,input_jacobian,Uncertainty-Aware MPC,rmse_pos3d,-104.84396016155718,156.7210188591416,1,5,0.13681181783363502
+main/takeoff,logged_wind,DATUM (exact NLP),rmse_pos3d,214.3306109737514,,1,1,
+main/takeoff,logged_wind,Dense + observer + weights,rmse_pos3d,112.0531620671165,248.21822671362034,4,5,0.27833318718871114
+main/takeoff,logged_wind,GP-MPC,rmse_pos3d,88.71606426434008,23.740854245158047,5,5,0.00048723875350542746
+main/takeoff,logged_wind,LQR,rmse_pos3d,46.939107715610604,23.740854245158047,5,5,0.005365222875580289
+main/takeoff,logged_wind,Linear MPC,rmse_pos3d,-0.21433031619683335,23.740854245158047,3,5,0.9812033360228516
+main/takeoff,logged_wind,Linear MPC + MLP,rmse_pos3d,67.25113137282716,111.88761306049018,4,5,0.17047934791840458
+main/takeoff,logged_wind,Offset-free MPC,rmse_pos3d,-9.72267012612134,23.740854245158047,2,5,0.31901177573386524
+main/takeoff,logged_wind,Uncertainty-Aware MPC,rmse_pos3d,-1.340870950164711,23.740854245158047,3,5,0.8829895208885835
+main/takeoff,mismatch_0.8,Dense + observer + weights,rmse_pos3d,56.491374854667946,89.10792796351383,4,5,0.1531862173607816
+main/takeoff,mismatch_0.8,GP-MPC,rmse_pos3d,114.3268684090765,14.209490393291926,5,5,2.3775839880947544e-05
+main/takeoff,mismatch_0.8,LQR,rmse_pos3d,54.68328486121716,14.209490393291926,5,5,0.0004346563157982502
+main/takeoff,mismatch_0.8,Linear MPC,rmse_pos3d,23.210484425116512,14.209490393291926,5,5,0.010535667451818751
+main/takeoff,mismatch_0.8,Linear MPC + MLP,rmse_pos3d,71.03249963826163,39.722052964059806,5,5,0.007679036336687474
+main/takeoff,mismatch_0.8,Offset-free MPC,rmse_pos3d,10.661019705593551,14.209490393291926,4,5,0.10565220933455687
+main/takeoff,mismatch_0.8,Uncertainty-Aware MPC,rmse_pos3d,20.64082200665306,14.209490393291926,5,5,0.015693434450839133
+main/takeoff,mismatch_1.2,Dense + observer + weights,rmse_pos3d,62.90971095953857,320.67661605218257,3,5,0.6149189734349332
+main/takeoff,mismatch_1.2,GP-MPC,rmse_pos3d,18.10529719762128,107.77149650107687,4,5,0.6651742848026504
+main/takeoff,mismatch_1.2,LQR,rmse_pos3d,43.33166797554911,107.7714965010769,4,5,0.3268143510653768
+main/takeoff,mismatch_1.2,Linear MPC,rmse_pos3d,-71.22372465555904,107.77149650107687,1,5,0.14042850563668802
+main/takeoff,mismatch_1.2,Linear MPC + MLP,rmse_pos3d,74.59821696345253,297.8317285375068,3,5,0.5250784233498857
+main/takeoff,mismatch_1.2,Offset-free MPC,rmse_pos3d,-82.1995406976542,107.7714965010769,0,5,0.10161043802982099
+main/takeoff,mismatch_1.2,Uncertainty-Aware MPC,rmse_pos3d,-71.9783790926316,107.77149650107687,1,5,0.13729885339271383
+main/takeoff,noise,Dense + observer + weights,rmse_pos3d,113.73183612949659,259.4385391421062,4,5,0.29045150366101735
+main/takeoff,noise,GP-MPC,rmse_pos3d,122.14349145154947,22.363500504918985,5,5,0.0001102517908676936
+main/takeoff,noise,LQR,rmse_pos3d,42.86113384362669,22.36350050491899,5,5,0.006000543087155891
+main/takeoff,noise,Linear MPC,rmse_pos3d,7.518946668372616,22.363500504918985,3,5,0.4034160672729051
+main/takeoff,noise,Linear MPC + MLP,rmse_pos3d,82.28132499090256,137.61800413644806,5,5,0.17224662465114296
+main/takeoff,noise,Offset-free MPC,rmse_pos3d,-2.4921584065336817,22.363500504918985,3,5,0.7724621453570443
+main/takeoff,noise,Uncertainty-Aware MPC,rmse_pos3d,6.463173306395584,22.363500504918985,3,5,0.4672824064557965
+main/takeoff,wind_0,Dense + observer + weights,rmse_pos3d,110.35340630847399,237.81588121774905,4,5,0.2670960529565043
+main/takeoff,wind_0,GP-MPC,rmse_pos3d,83.22537308552234,24.066902132442216,5,5,0.0006577782105916473
+main/takeoff,wind_0,LQR,rmse_pos3d,51.160218459646785,24.066902132442216,5,5,0.004123686536266255
+main/takeoff,wind_0,Linear MPC,rmse_pos3d,5.005444676353545,24.066902132442216,3,5,0.5945832360122146
+main/takeoff,wind_0,Linear MPC + MLP,rmse_pos3d,71.00253070140113,106.64835965595908,4,5,0.13823685534270594
+main/takeoff,wind_0,Offset-free MPC,rmse_pos3d,-4.387301899366949,24.066902132442216,2,5,0.6393829254207976
+main/takeoff,wind_0,Uncertainty-Aware MPC,rmse_pos3d,3.6769554445185806,24.066902132442216,3,5,0.6932483405183792
+main/takeoff,wind_10,Dense + observer + weights,rmse_pos3d,100.2339488682923,201.44776634839388,4,5,0.23928500833901306
+main/takeoff,wind_10,GP-MPC,rmse_pos3d,106.55737441468825,14.766960779422261,5,5,3.66307924168808e-05
+main/takeoff,wind_10,LQR,rmse_pos3d,104.92010203494996,14.766960779422261,5,5,3.895119970313371e-05
+main/takeoff,wind_10,Linear MPC,rmse_pos3d,11.554559380444138,14.766960779422261,4,5,0.09554697751291538
+main/takeoff,wind_10,Linear MPC + MLP,rmse_pos3d,80.28275529230666,116.4321484318191,4,5,0.128091157943818
+main/takeoff,wind_10,Offset-free MPC,rmse_pos3d,7.259742492964397,14.766960779422261,4,5,0.2440005076717588
+main/takeoff,wind_10,Uncertainty-Aware MPC,rmse_pos3d,10.21023198283678,14.766960779422261,4,5,0.12731533137512369
+main/takeoff,wind_15,Dense + observer + weights,rmse_pos3d,79.81731509339302,151.74521049779983,4,5,0.2179669601921118
+main/takeoff,wind_15,GP-MPC,rmse_pos3d,122.07414524355067,7.750161299321814,5,5,1.6346723861830154e-06
+main/takeoff,wind_15,LQR,rmse_pos3d,105.43030764878904,7.750161299321822,5,5,2.9346012695996084e-06
+main/takeoff,wind_15,Linear MPC,rmse_pos3d,23.95499313193024,7.75016129932182,5,5,0.0010128103463214896
+main/takeoff,wind_15,Linear MPC + MLP,rmse_pos3d,94.85022498945308,99.03208273801182,4,5,0.05643721801062757
+main/takeoff,wind_15,Offset-free MPC,rmse_pos3d,14.64140657784029,7.75016129932182,5,5,0.006317872453904803
+main/takeoff,wind_15,Uncertainty-Aware MPC,rmse_pos3d,21.951256528867777,7.75016129932182,5,5,0.00141310450767222
+main/takeoff,wind_5,Dense + observer + weights,rmse_pos3d,108.47545480552955,232.74802719365064,4,5,0.26532231393230027
+main/takeoff,wind_5,GP-MPC,rmse_pos3d,108.3484251729767,18.956287993967873,5,5,9.21525770831412e-05
+main/takeoff,wind_5,LQR,rmse_pos3d,93.85520073540741,18.956287993967873,5,5,0.0001622580935925401
+main/takeoff,wind_5,Linear MPC,rmse_pos3d,8.04300728815237,18.956287993967873,3,5,0.3040855832285062
+main/takeoff,wind_5,Linear MPC + MLP,rmse_pos3d,64.89768530539817,95.46314816133906,4,5,0.13213435101598156
+main/takeoff,wind_5,Offset-free MPC,rmse_pos3d,2.331875086344925,18.956287993967873,3,5,0.7498855115825305
+main/takeoff,wind_5,Uncertainty-Aware MPC,rmse_pos3d,6.886506545501237,18.956287993967873,3,5,0.37020901670336864
+main/takeoff,wind_preview,Dense + observer + weights,rmse_pos3d,99.0530611689766,226.52924802573213,4,5,0.2915075268869847
+main/takeoff,wind_preview,GP-MPC,rmse_pos3d,90.47425235823178,24.38610420280503,5,5,0.0005010245722766965
+main/takeoff,wind_preview,LQR,rmse_pos3d,45.868273549566304,24.38610420280503,5,5,0.006417512072366462
+main/takeoff,wind_preview,Linear MPC,rmse_pos3d,-1.2851644822411372,24.38610420280503,3,5,0.8907463195992686
+main/takeoff,wind_preview,Linear MPC + MLP,rmse_pos3d,72.24697142826807,109.19923172333016,4,5,0.14009879572185077
+main/takeoff,wind_preview,Offset-free MPC,rmse_pos3d,-10.793504292165645,24.38610420280503,2,5,0.2864687551871246
+main/takeoff,wind_preview,Uncertainty-Aware MPC,rmse_pos3d,-2.411705116209015,24.38610420280503,2,5,0.7972360047308513
+gate_gain_0.05/takeoff,logged_wind,Dense + observer + weights,nrmse,-0.2916733630496593,,0,1,
+gate_gain_0.05/takeoff,logged_wind,GP-MPC,nrmse,0.18114478090353536,,1,1,
+gate_gain_0.05/takeoff,logged_wind,LQR,nrmse,-0.287886067525122,,0,1,
+gate_gain_0.05/takeoff,logged_wind,Linear MPC,nrmse,-0.2315457632056055,,0,1,
+gate_gain_0.05/takeoff,logged_wind,Linear MPC + MLP,nrmse,-0.1575180217334753,,0,1,
+gate_gain_0.05/takeoff,logged_wind,Offset-free MPC,nrmse,-0.3170305845916346,,0,1,
+gate_gain_0.05/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,-0.23255986569547193,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Dense + observer + weights,nrmse,-0.2916733630496593,,0,1,
+gate_gain_0.20/takeoff,logged_wind,GP-MPC,nrmse,0.18114478090353536,,1,1,
+gate_gain_0.20/takeoff,logged_wind,LQR,nrmse,-0.287886067525122,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Linear MPC,nrmse,-0.2315457632056055,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Linear MPC + MLP,nrmse,-0.1575180217334753,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Offset-free MPC,nrmse,-0.3170305845916346,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,-0.23255986569547193,,0,1,
+ned_nominal/takeoff,logged_wind,Dense + observer + weights,nrmse,-1.3415980588040084,,0,1,
+ned_nominal/takeoff,logged_wind,GP-MPC,nrmse,-0.422826001838025,,0,1,
+ned_nominal/takeoff,logged_wind,LQR,nrmse,1.4375955356686352,,1,1,
+ned_nominal/takeoff,logged_wind,Linear MPC,nrmse,-0.3966191854273231,,0,1,
+ned_nominal/takeoff,logged_wind,Linear MPC + MLP,nrmse,-1.3811896515755937,,0,1,
+ned_nominal/takeoff,logged_wind,Offset-free MPC,nrmse,-0.4906364809855579,,0,1,
+ned_nominal/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,-0.4149345608667723,,0,1,
+held_plant43/landing,logged_wind,Dense + observer + weights,nrmse,-1.6609031050455973,,0,1,
+held_plant43/landing,logged_wind,GP-MPC,nrmse,0.3442604492282664,,1,1,
+held_plant43/landing,logged_wind,LQR,nrmse,-1.7985503064916193,,0,1,
+held_plant43/landing,logged_wind,Linear MPC,nrmse,0.5909450890277634,,1,1,
+held_plant43/landing,logged_wind,Linear MPC + MLP,nrmse,-1.5738844656522843,,0,1,
+held_plant43/landing,logged_wind,Offset-free MPC,nrmse,2.097994724975785,,1,1,
+held_plant43/landing,logged_wind,Uncertainty-Aware MPC,nrmse,0.6788196300450933,,1,1,
+held_plant43/takeoff,logged_wind,Dense + observer + weights,nrmse,0.019111283054606965,,1,1,
+held_plant43/takeoff,logged_wind,GP-MPC,nrmse,-0.2482344689316145,,0,1,
+held_plant43/takeoff,logged_wind,LQR,nrmse,-0.4028691512878746,,0,1,
+held_plant43/takeoff,logged_wind,Linear MPC,nrmse,-0.17960168009495847,,0,1,
+held_plant43/takeoff,logged_wind,Linear MPC + MLP,nrmse,0.6755444844105143,,1,1,
+held_plant43/takeoff,logged_wind,Offset-free MPC,nrmse,-0.17234417664273094,,0,1,
+held_plant43/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,-0.1852009783283557,,0,1,
+held_plant44/landing,logged_wind,Dense + observer + weights,nrmse,1.6635228832670372,,1,1,
+held_plant44/landing,logged_wind,GP-MPC,nrmse,9.70821104948092,,1,1,
+held_plant44/landing,logged_wind,LQR,nrmse,0.3681780306858884,,1,1,
+held_plant44/landing,logged_wind,Linear MPC,nrmse,-0.2357711026957081,,0,1,
+held_plant44/landing,logged_wind,Linear MPC + MLP,nrmse,2.7152672528052064,,1,1,
+held_plant44/landing,logged_wind,Offset-free MPC,nrmse,0.2709014075021523,,1,1,
+held_plant44/landing,logged_wind,Uncertainty-Aware MPC,nrmse,-0.3210970802439115,,0,1,
+held_plant44/takeoff,logged_wind,Dense + observer + weights,nrmse,0.6899926886604422,,1,1,
+held_plant44/takeoff,logged_wind,GP-MPC,nrmse,-0.34465960081348945,,0,1,
+held_plant44/takeoff,logged_wind,LQR,nrmse,1.308404547125738,,1,1,
+held_plant44/takeoff,logged_wind,Linear MPC,nrmse,-0.2102978757535816,,0,1,
+held_plant44/takeoff,logged_wind,Linear MPC + MLP,nrmse,-0.22190697923923208,,0,1,
+held_plant44/takeoff,logged_wind,Offset-free MPC,nrmse,-0.26010119343828264,,0,1,
+held_plant44/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,-0.12968687214107844,,0,1,
+held_plant45/landing,logged_wind,Dense + observer + weights,nrmse,-1.4104514754325486,,0,1,
+held_plant45/landing,logged_wind,GP-MPC,nrmse,-4.4838041003394515,,0,1,
+held_plant45/landing,logged_wind,LQR,nrmse,-5.342832633006221,,0,1,
+held_plant45/landing,logged_wind,Linear MPC,nrmse,2.891049413341367,,1,1,
+held_plant45/landing,logged_wind,Linear MPC + MLP,nrmse,-3.825295491265347,,0,1,
+held_plant45/landing,logged_wind,Offset-free MPC,nrmse,3.458209236177659,,1,1,
+held_plant45/landing,logged_wind,Uncertainty-Aware MPC,nrmse,3.128152026073508,,1,1,
+held_plant45/takeoff,logged_wind,Dense + observer + weights,nrmse,1.477015435731153,,1,1,
+held_plant45/takeoff,logged_wind,GP-MPC,nrmse,0.6856187550214057,,1,1,
+held_plant45/takeoff,logged_wind,LQR,nrmse,3.229500025115054,,1,1,
+held_plant45/takeoff,logged_wind,Linear MPC,nrmse,-0.09073428107948134,,0,1,
+held_plant45/takeoff,logged_wind,Linear MPC + MLP,nrmse,1.22192616459002,,1,1,
+held_plant45/takeoff,logged_wind,Offset-free MPC,nrmse,1.1148957755956264,,1,1,
+held_plant45/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,-0.009073223830036614,,0,1,
+held_plant46/landing,logged_wind,Dense + observer + weights,nrmse,-0.06286331765946152,,0,1,
+held_plant46/landing,logged_wind,GP-MPC,nrmse,1.0835598427651463,,1,1,
+held_plant46/landing,logged_wind,LQR,nrmse,0.7686557156220402,,1,1,
+held_plant46/landing,logged_wind,Linear MPC,nrmse,0.16408767335971386,,1,1,
+held_plant46/landing,logged_wind,Linear MPC + MLP,nrmse,0.03313922791906676,,1,1,
+held_plant46/landing,logged_wind,Offset-free MPC,nrmse,0.05479941033131097,,1,1,
+held_plant46/landing,logged_wind,Uncertainty-Aware MPC,nrmse,0.12058879684936552,,1,1,
+held_plant46/takeoff,logged_wind,Dense + observer + weights,nrmse,0.24837328477316745,,1,1,
+held_plant46/takeoff,logged_wind,GP-MPC,nrmse,0.2884922098519096,,1,1,
+held_plant46/takeoff,logged_wind,LQR,nrmse,1.209105867403316,,1,1,
+held_plant46/takeoff,logged_wind,Linear MPC,nrmse,0.06971749306492847,,1,1,
+held_plant46/takeoff,logged_wind,Linear MPC + MLP,nrmse,0.6228714578444485,,1,1,
+held_plant46/takeoff,logged_wind,Offset-free MPC,nrmse,-0.21817848306555554,,0,1,
+held_plant46/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,0.03472179285308474,,1,1,
+main/landing,alt_k1,Dense + observer + weights,nrmse,1.0297888882552253,2.8078838769748447,3,5,0.3661334158797816
+main/landing,alt_k1,GP-MPC,nrmse,1.2758379070649073,0.3646448339230206,5,5,0.0006286644646720673
+main/landing,alt_k1,LQR,nrmse,1.4169543620295486,0.3646448339230206,5,5,0.0004185799619237499
+main/landing,alt_k1,Linear MPC,nrmse,0.6088143998327351,0.3646448339230206,5,5,0.00976629217191015
+main/landing,alt_k1,Linear MPC + MLP,nrmse,1.7782712270850027,2.1659053361658147,4,5,0.0848294017385202
+main/landing,alt_k1,Offset-free MPC,nrmse,-0.08528361613862101,0.3646448339230206,3,5,0.5515093510170516
+main/landing,alt_k1,Uncertainty-Aware MPC,nrmse,0.30469166744290765,0.3646448339230206,4,5,0.08114067229350637
+main/landing,alt_k2,Dense + observer + weights,nrmse,0.6087288025094584,2.2228790187047456,2,5,0.4894120489032729
+main/landing,alt_k2,GP-MPC,nrmse,1.0533722815274071,0.340706498739267,5,5,0.0010117739140897467
+main/landing,alt_k2,LQR,nrmse,1.201985620942141,0.340706498739267,5,5,0.0006088766093115457
+main/landing,alt_k2,Linear MPC,nrmse,0.9539588153433813,0.340706498739267,5,5,0.001476202244918334
+main/landing,alt_k2,Linear MPC + MLP,nrmse,1.408955877831821,1.8170396369779995,4,5,0.09766433659952191
+main/landing,alt_k2,Offset-free MPC,nrmse,0.06984464782464883,0.340706498739267,4,5,0.5996785196768859
+main/landing,alt_k2,Uncertainty-Aware MPC,nrmse,0.5164637372816232,0.340706498739267,5,5,0.01360030777045808
+main/landing,alt_symmetric,Dense + observer + weights,nrmse,0.9383901184300288,1.3599031597536755,5,5,0.12787918238519708
+main/landing,alt_symmetric,GP-MPC,nrmse,1.8022085978694675,0.31291763173909304,5,5,8.942433640202176e-05
+main/landing,alt_symmetric,LQR,nrmse,1.6563491595262014,0.31291763173909304,5,5,0.00012474405602590306
+main/landing,alt_symmetric,Linear MPC,nrmse,0.6802814953044973,0.31291763173909304,5,5,0.0037983447677325567
+main/landing,alt_symmetric,Linear MPC + MLP,nrmse,2.1633442080765746,2.4390089223176754,5,5,0.06949378519445269
+main/landing,alt_symmetric,Offset-free MPC,nrmse,0.12580786213460016,0.31291763173909304,2,5,0.3268375888444904
+main/landing,alt_symmetric,Uncertainty-Aware MPC,nrmse,0.5479851818046062,0.31291763173909304,5,5,0.008266466021262422
+main/landing,components,DATUM (residual only),nrmse,0.6923427277840176,0.3506797451240913,5,5,0.0053932802217710836
+main/landing,components,DATUM + observer only,nrmse,0.2663918914891255,0.05308560452669441,5,5,0.00015390337837580185
+main/landing,components,DATUM + weights only,nrmse,0.4239639799226774,0.38640214406608275,5,5,0.03816457963687962
+main/landing,components,Dense + observer + weights,nrmse,0.2750986096994764,2.284356640025895,3,5,0.7549046516517882
+main/landing,components,GP-MPC,nrmse,0.605668727722324,0.519694634712167,5,5,0.031801485506335755
+main/landing,components,LQR,nrmse,0.5788290868696893,0.519694634712167,4,5,0.036490313952934575
+main/landing,components,Linear MPC,nrmse,1.0067698661861277,0.519694634712167,5,5,0.005773943986005382
+main/landing,components,Linear MPC + MLP,nrmse,0.8682626500939229,2.21395894242753,3,5,0.3374256601262178
+main/landing,components,Offset-free MPC,nrmse,0.6954033197800789,0.519694634712167,5,5,0.020561159375606687
+main/landing,components,Uncertainty-Aware MPC,nrmse,0.6822747967658229,0.519694634712167,5,5,0.021867376816415603
+main/landing,horizon_10,Dense + observer + weights,nrmse,3.44417250029242,6.229243177770413,3,5,0.19955165306021336
+main/landing,horizon_10,GP-MPC,nrmse,7.245119087163962,0.3713211580078406,5,5,6.950653542636544e-07
+main/landing,horizon_10,LQR,nrmse,-0.29623358986171233,0.3713211580078406,1,5,0.09111762570236819
+main/landing,horizon_10,Linear MPC,nrmse,3.3930170073873156,0.3713211580078406,5,5,1.4333908549623405e-05
+main/landing,horizon_10,Linear MPC + MLP,nrmse,3.853545319630507,6.632710089930862,3,5,0.18202152490797838
+main/landing,horizon_10,Offset-free MPC,nrmse,3.6315606211908324,0.3713211580078406,5,5,1.093714448281322e-05
+main/landing,horizon_10,Uncertainty-Aware MPC,nrmse,1.9204394564533178,0.3713211580078406,5,5,0.00013667169897449264
+main/landing,horizon_40,Dense + observer + weights,nrmse,0.3178277001845643,1.3340110498907778,3,5,0.5444606203577738
+main/landing,horizon_40,GP-MPC,nrmse,1.217692323175119,0.7842531738515993,5,5,0.01253688680779334
+main/landing,horizon_40,LQR,nrmse,1.7366120233625995,0.7842531738515994,5,5,0.0035501345299141555
+main/landing,horizon_40,Linear MPC,nrmse,0.5274298427825928,0.7842531738515994,4,5,0.13526406893796947
+main/landing,horizon_40,Linear MPC + MLP,nrmse,0.4645299530010762,1.9243347712904533,3,5,0.5394203338039419
+main/landing,horizon_40,Offset-free MPC,nrmse,1.3242997698410128,0.7842531738515994,5,5,0.009389315334404664
+main/landing,horizon_40,Uncertainty-Aware MPC,nrmse,0.44187654412667465,0.7842531738515994,3,5,0.1927828799230975
+main/landing,input_envelope,Dense + observer + weights,nrmse,1.8768858165508084,2.942916887954131,4,5,0.15131315960265723
+main/landing,input_envelope,GP-MPC,nrmse,1.75008466932958,0.39486167011055606,5,5,0.00025052813972995793
+main/landing,input_envelope,LQR,nrmse,0.009871136105185575,0.3948616701105562,2,5,0.9479959735956142
+main/landing,input_envelope,Linear MPC,nrmse,1.6151383095623282,0.39486167011055606,5,5,0.0003427792372645107
+main/landing,input_envelope,Linear MPC + MLP,nrmse,1.818561955400762,2.9905217650225366,3,5,0.16660908153474277
+main/landing,input_envelope,Offset-free MPC,nrmse,1.0369482360384201,0.39486167011055606,5,5,0.0018808615481369364
+main/landing,input_envelope,Uncertainty-Aware MPC,nrmse,1.2302180571296435,0.39486167011055606,5,5,0.0009824500453009413
+main/landing,input_jacobian,Dense + observer + weights,nrmse,-3.560614672615462,5.991167505133885,0,5,0.17427326901177884
+main/landing,input_jacobian,GP-MPC,nrmse,-1.3828995052962052,6.041791911773865,4,5,0.5596421518219221
+main/landing,input_jacobian,LQR,nrmse,-1.6843134132450057,6.041791911773863,4,5,0.4821280578278443
+main/landing,input_jacobian,Linear MPC,nrmse,-1.2563726339285675,6.041791911773865,4,5,0.5946401864060038
+main/landing,input_jacobian,Linear MPC + MLP,nrmse,-2.9367081901554473,5.354517220153591,0,5,0.2024838890601939
+main/landing,input_jacobian,Offset-free MPC,nrmse,-1.5677391803346161,6.041791911773863,4,5,0.5111089190212563
+main/landing,input_jacobian,Uncertainty-Aware MPC,nrmse,-1.580867703348872,6.041791911773863,4,5,0.5077816282196024
+main/landing,logged_wind,Dense + observer + weights,nrmse,0.2750986096994764,2.284356640025895,3,5,0.7549046516517882
+main/landing,logged_wind,GP-MPC,nrmse,0.605668727722324,0.519694634712167,5,5,0.031801485506335755
+main/landing,logged_wind,LQR,nrmse,0.5788290868696893,0.519694634712167,4,5,0.036490313952934575
+main/landing,logged_wind,Linear MPC,nrmse,1.0067698661861277,0.519694634712167,5,5,0.005773943986005382
+main/landing,logged_wind,Linear MPC + MLP,nrmse,0.8682626500939229,2.21395894242753,3,5,0.3374256601262178
+main/landing,logged_wind,Offset-free MPC,nrmse,0.6954033197800789,0.519694634712167,5,5,0.020561159375606687
+main/landing,logged_wind,Uncertainty-Aware MPC,nrmse,0.6822747967658229,0.519694634712167,5,5,0.021867376816415603
+main/landing,mismatch_0.8,Dense + observer + weights,nrmse,0.3327242641012439,2.1632482419592134,2,5,0.691333708822845
+main/landing,mismatch_0.8,GP-MPC,nrmse,1.5647452388503829,0.6628620135083543,5,5,0.0028025073691964287
+main/landing,mismatch_0.8,LQR,nrmse,0.27958918978713365,0.6628620135083543,3,5,0.3065687776208402
+main/landing,mismatch_0.8,Linear MPC,nrmse,1.3488103868944958,0.6628620135083543,5,5,0.004835165816684202
+main/landing,mismatch_0.8,Linear MPC + MLP,nrmse,1.105216391796659,2.6358065471538437,3,5,0.30905171181333446
+main/landing,mismatch_0.8,Offset-free MPC,nrmse,0.5048503642246716,0.6628620135083543,5,5,0.1019601943352248
+main/landing,mismatch_0.8,Uncertainty-Aware MPC,nrmse,1.0315072085091495,0.6628620135083543,5,5,0.01244208986876531
+main/landing,mismatch_1.2,Dense + observer + weights,nrmse,0.058535527917565756,2.1360970004165396,2,5,0.9430064564070404
+main/landing,mismatch_1.2,GP-MPC,nrmse,0.40994248309770176,0.5731185667655573,5,5,0.11799623651774495
+main/landing,mismatch_1.2,LQR,nrmse,0.8671158552908572,0.5731185667655573,5,5,0.013688093089229884
+main/landing,mismatch_1.2,Linear MPC,nrmse,0.31406417113162133,0.5731185667655573,3,5,0.20279133595767965
+main/landing,mismatch_1.2,Linear MPC + MLP,nrmse,0.4058245343259417,1.406191331011434,2,5,0.4678663594489023
+main/landing,mismatch_1.2,Offset-free MPC,nrmse,0.15043106782577845,0.5731185667655573,2,5,0.5065261448430423
+main/landing,mismatch_1.2,Uncertainty-Aware MPC,nrmse,-0.11910296271066576,0.5731185667655573,2,5,0.5948642942200213
+main/landing,noise,Dense + observer + weights,nrmse,0.41904458063290395,2.1346748071904447,3,5,0.6147001787109618
+main/landing,noise,GP-MPC,nrmse,0.751276337006855,0.3216454569742927,5,5,0.002914850283761473
+main/landing,noise,LQR,nrmse,0.8191008241103617,0.3216454569742927,5,5,0.0021113018850767214
+main/landing,noise,Linear MPC,nrmse,1.0647677465024576,0.3216454569742927,5,5,0.0007783335798363493
+main/landing,noise,Linear MPC + MLP,nrmse,0.8686896273586339,1.9903028157957188,3,5,0.2922716019142028
+main/landing,noise,Offset-free MPC,nrmse,0.5885166308954525,0.3216454569742927,5,5,0.007080339406136602
+main/landing,noise,Uncertainty-Aware MPC,nrmse,0.8065297160619238,0.3216454569742927,5,5,0.0022373300357092767
+main/landing,wind_0,Dense + observer + weights,nrmse,0.26155816336783183,2.2943039415537627,3,5,0.7674351684416469
+main/landing,wind_0,GP-MPC,nrmse,0.6511325455480087,0.5224428406659647,5,5,0.025809587268877856
+main/landing,wind_0,LQR,nrmse,0.5724747937588403,0.5224428406659647,4,5,0.038314612465050295
+main/landing,wind_0,Linear MPC,nrmse,1.0211539307534658,0.5224428406659647,5,5,0.00559183154315947
+main/landing,wind_0,Linear MPC + MLP,nrmse,0.8681313402271364,2.264434883344929,3,5,0.34712489512874756
+main/landing,wind_0,Offset-free MPC,nrmse,0.6783522761857445,0.5224428406659647,5,5,0.022657051368660933
+main/landing,wind_0,Uncertainty-Aware MPC,nrmse,0.6850495174285541,0.5224428406659647,5,5,0.021953118468435576
+main/landing,wind_10,Dense + observer + weights,nrmse,0.05638396196001585,2.0362830570287382,2,5,0.942411795320555
+main/landing,wind_10,GP-MPC,nrmse,0.5866552741732415,0.45462609571201434,5,5,0.023110646601342176
+main/landing,wind_10,LQR,nrmse,0.49327452377690373,0.45462609571201434,4,5,0.03945414229057193
+main/landing,wind_10,Linear MPC,nrmse,1.5199536369255378,0.45462609571201434,5,5,0.0007492291044826664
+main/landing,wind_10,Linear MPC + MLP,nrmse,0.17975108770400397,1.9484996825390861,2,5,0.8104835770871549
+main/landing,wind_10,Offset-free MPC,nrmse,0.7298019277689175,0.45462609571201434,5,5,0.011186396489962369
+main/landing,wind_10,Uncertainty-Aware MPC,nrmse,0.8738743168754187,0.45462609571201434,5,5,0.005937907737936485
+main/landing,wind_15,Dense + observer + weights,nrmse,0.12388310495214103,1.4278766258792648,3,5,0.8214871830087138
+main/landing,wind_15,GP-MPC,nrmse,1.0204330103041528,0.4482840601015142,5,5,0.0032066416801592515
+main/landing,wind_15,LQR,nrmse,0.667193824128936,0.4482840601015142,5,5,0.014467254327162088
+main/landing,wind_15,Linear MPC,nrmse,1.4402610889742935,0.4482840601015142,5,5,0.0008731833415274332
+main/landing,wind_15,Linear MPC + MLP,nrmse,-0.14193648598622605,0.8340761331045164,2,5,0.6612135003882081
+main/landing,wind_15,Offset-free MPC,nrmse,0.11568086523565543,0.4482840601015142,3,5,0.5133071618583741
+main/landing,wind_15,Uncertainty-Aware MPC,nrmse,0.9660361248781861,0.4482840601015142,5,5,0.003922778238708535
+main/landing,wind_5,Dense + observer + weights,nrmse,0.16909959019455076,2.1384185385184247,3,5,0.8369683839198196
+main/landing,wind_5,GP-MPC,nrmse,0.6113676556858778,0.504881328075524,5,5,0.028251471815488538
+main/landing,wind_5,LQR,nrmse,0.6204094554595951,0.504881328075524,5,5,0.026983744646948294
+main/landing,wind_5,Linear MPC,nrmse,1.0408025939598249,0.504881328075524,5,5,0.004612008936655027
+main/landing,wind_5,Linear MPC + MLP,nrmse,0.800571565125162,2.4425132535704934,3,5,0.4142870346394371
+main/landing,wind_5,Offset-free MPC,nrmse,0.7051451710337722,0.504881328075524,5,5,0.017875590145756928
+main/landing,wind_5,Uncertainty-Aware MPC,nrmse,0.6940677703029536,0.504881328075524,5,5,0.018829583396837688
+main/landing,wind_preview,Dense + observer + weights,nrmse,0.3620659311355168,2.203330450950201,3,5,0.6718882559231691
+main/landing,wind_preview,GP-MPC,nrmse,0.6059867804655664,0.5124397639764205,5,5,0.030406513036999625
+main/landing,wind_preview,LQR,nrmse,0.5758707075212212,0.5124397639764205,4,5,0.035522515370413475
+main/landing,wind_preview,Linear MPC,nrmse,1.0038114868376595,0.5124397639764205,5,5,0.005547651523214285
+main/landing,wind_preview,Linear MPC + MLP,nrmse,0.9048372673390972,2.170042581950964,3,5,0.31141049191147757
+main/landing,wind_preview,Offset-free MPC,nrmse,0.6924449404316108,0.5124397639764205,5,5,0.019917170959312978
+main/landing,wind_preview,Uncertainty-Aware MPC,nrmse,0.6793164174173548,0.5124397639764205,5,5,0.0211928315955759
+plant43/landing,logged_wind,Dense + observer + weights,nrmse,-0.38312575113227076,,0,1,
+plant43/landing,logged_wind,GP-MPC,nrmse,1.18460424759358,,1,1,
+plant43/landing,logged_wind,LQR,nrmse,-1.2757925855605872,,0,1,
+plant43/landing,logged_wind,Linear MPC,nrmse,1.286877724615652,,1,1,
+plant43/landing,logged_wind,Linear MPC + MLP,nrmse,-0.562880550631887,,0,1,
+plant43/landing,logged_wind,Offset-free MPC,nrmse,2.641997731899027,,1,1,
+plant43/landing,logged_wind,Uncertainty-Aware MPC,nrmse,1.3363375053480566,,1,1,
+plant43/takeoff,logged_wind,Dense + observer + weights,nrmse,0.5410468252862777,,1,1,
+plant43/takeoff,logged_wind,GP-MPC,nrmse,0.27252441608032596,,1,1,
+plant43/takeoff,logged_wind,LQR,nrmse,-0.1714399576533423,,0,1,
+plant43/takeoff,logged_wind,Linear MPC,nrmse,0.2358643701560288,,1,1,
+plant43/takeoff,logged_wind,Linear MPC + MLP,nrmse,0.8131166660062621,,1,1,
+plant43/takeoff,logged_wind,Offset-free MPC,nrmse,0.35874087905538987,,1,1,
+plant43/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,0.23981283248934293,,1,1,
+plant44/landing,logged_wind,Dense + observer + weights,nrmse,2.016166805080892,,1,1,
+plant44/landing,logged_wind,GP-MPC,nrmse,5.948397019887905,,1,1,
+plant44/landing,logged_wind,LQR,nrmse,0.7424731041788926,,1,1,
+plant44/landing,logged_wind,Linear MPC,nrmse,0.33115046163251627,,1,1,
+plant44/landing,logged_wind,Linear MPC + MLP,nrmse,3.1999302542668655,,1,1,
+plant44/landing,logged_wind,Offset-free MPC,nrmse,0.21867937438097806,,1,1,
+plant44/landing,logged_wind,Uncertainty-Aware MPC,nrmse,-0.062431895534216686,,0,1,
+plant44/takeoff,logged_wind,Dense + observer + weights,nrmse,1.3530662553582165,,1,1,
+plant44/takeoff,logged_wind,GP-MPC,nrmse,-0.01049070713775424,,0,1,
+plant44/takeoff,logged_wind,LQR,nrmse,1.5755106477561154,,1,1,
+plant44/takeoff,logged_wind,Linear MPC,nrmse,0.6162635051028369,,1,1,
+plant44/takeoff,logged_wind,Linear MPC + MLP,nrmse,0.2147371582805051,,1,1,
+plant44/takeoff,logged_wind,Offset-free MPC,nrmse,-0.013754438536110802,,0,1,
+plant44/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,-0.07906354037981078,,0,1,
+plant45/landing,logged_wind,Dense + observer + weights,nrmse,2.2016978055543035,,1,1,
+plant45/landing,logged_wind,GP-MPC,nrmse,-3.535532433455243,,0,1,
+plant45/landing,logged_wind,LQR,nrmse,0.04158445479309414,,1,1,
+plant45/landing,logged_wind,Linear MPC,nrmse,0.07278493314114698,,1,1,
+plant45/landing,logged_wind,Linear MPC + MLP,nrmse,1.5340486765046784,,1,1,
+plant45/landing,logged_wind,Offset-free MPC,nrmse,1.2509345091457664,,1,1,
+plant45/landing,logged_wind,Uncertainty-Aware MPC,nrmse,-0.27363848456280415,,0,1,
+plant45/takeoff,logged_wind,Dense + observer + weights,nrmse,1.0523148833706004,,1,1,
+plant45/takeoff,logged_wind,GP-MPC,nrmse,-0.41430319725048004,,0,1,
+plant45/takeoff,logged_wind,LQR,nrmse,2.7819866062025307,,1,1,
+plant45/takeoff,logged_wind,Linear MPC,nrmse,-0.6104266687986855,,0,1,
+plant45/takeoff,logged_wind,Linear MPC + MLP,nrmse,0.4489592864582159,,1,1,
+plant45/takeoff,logged_wind,Offset-free MPC,nrmse,0.5697023673566382,,1,1,
+plant45/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,-0.4404747461820242,,0,1,
+plant46/landing,logged_wind,Dense + observer + weights,nrmse,-0.05378409342406976,,0,1,
+plant46/landing,logged_wind,GP-MPC,nrmse,2.008444704816966,,1,1,
+plant46/landing,logged_wind,LQR,nrmse,0.8082274374997832,,1,1,
+plant46/landing,logged_wind,Linear MPC,nrmse,0.15065550824299634,,1,1,
+plant46/landing,logged_wind,Linear MPC + MLP,nrmse,0.03484091240459153,,1,1,
+plant46/landing,logged_wind,Offset-free MPC,nrmse,0.023931080573275754,,1,1,
+plant46/landing,logged_wind,Uncertainty-Aware MPC,nrmse,0.12225009159813272,,1,1,
+plant46/takeoff,logged_wind,Dense + observer + weights,nrmse,0.4161468134996835,,1,1,
+plant46/takeoff,logged_wind,GP-MPC,nrmse,0.06054734576280141,,1,1,
+plant46/takeoff,logged_wind,LQR,nrmse,1.215647270268671,,1,1,
+plant46/takeoff,logged_wind,Linear MPC,nrmse,0.0728333735204576,,1,1,
+plant46/takeoff,logged_wind,Linear MPC + MLP,nrmse,0.6938330946220408,,1,1,
+plant46/takeoff,logged_wind,Offset-free MPC,nrmse,-0.2210568165934057,,0,1,
+plant46/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,0.03830144014103043,,1,1,
+main/takeoff,alt_k1,Dense + observer + weights,nrmse,0.12296774493668798,0.4841470437475435,3,5,0.5195930769437034
+main/takeoff,alt_k1,GP-MPC,nrmse,0.08029868239493827,0.30052792730604094,3,5,0.49937641836573643
+main/takeoff,alt_k1,LQR,nrmse,-0.3373142608306852,0.30052792730604094,0,5,0.03565399174987203
+main/takeoff,alt_k1,Linear MPC,nrmse,-0.12904259388380718,0.30052792730604094,2,5,0.2990865384031332
+main/takeoff,alt_k1,Linear MPC + MLP,nrmse,0.21798240368822017,0.5930943488907887,3,5,0.3652157203447703
+main/takeoff,alt_k1,Offset-free MPC,nrmse,-0.17861461347080093,0.30052792730604094,2,5,0.1742587669891265
+main/takeoff,alt_k1,Uncertainty-Aware MPC,nrmse,-0.13579496912406236,0.30052792730604094,2,5,0.277947101234227
+main/takeoff,alt_k2,Dense + observer + weights,nrmse,0.24177767719880242,0.5877267204981562,3,5,0.31711009172985055
+main/takeoff,alt_k2,GP-MPC,nrmse,0.6054405896741918,0.23386654112445124,5,5,0.001984811782765288
+main/takeoff,alt_k2,LQR,nrmse,-0.09074336456063511,0.23386654112445124,1,5,0.34198334097720196
+main/takeoff,alt_k2,Linear MPC,nrmse,0.04213641721438934,0.23386654112445124,3,5,0.6431751484409286
+main/takeoff,alt_k2,Linear MPC + MLP,nrmse,0.41721675773109757,0.6504836189960174,3,5,0.14954527750368812
+main/takeoff,alt_k2,Offset-free MPC,nrmse,-0.025574308092456734,0.23386654112445124,3,5,0.7765577575435437
+main/takeoff,alt_k2,Uncertainty-Aware MPC,nrmse,0.03986273055495584,0.23386654112445124,3,5,0.6607070034611355
+main/takeoff,alt_symmetric,Dense + observer + weights,nrmse,0.09491706012787637,0.4894558106827445,3,5,0.6188522714009852
+main/takeoff,alt_symmetric,GP-MPC,nrmse,0.41625890315480296,0.28582715933509567,5,5,0.015559955475757094
+main/takeoff,alt_symmetric,LQR,nrmse,-0.42185439212258213,0.28582715933509567,0,5,0.014880092797564425
+main/takeoff,alt_symmetric,Linear MPC,nrmse,0.2980932934383853,0.28582715933509567,5,5,0.04431331864684979
+main/takeoff,alt_symmetric,Linear MPC + MLP,nrmse,0.10374707111264403,0.6147182514038907,3,5,0.6637620760620255
+main/takeoff,alt_symmetric,Offset-free MPC,nrmse,0.3567399398434721,0.28582715933509567,5,5,0.025694006583646838
+main/takeoff,alt_symmetric,Uncertainty-Aware MPC,nrmse,0.2933491900629488,0.28582715933509567,5,5,0.04641869850179508
+main/takeoff,components,DATUM (residual only),nrmse,0.32087727846963443,0.23280129433526314,5,5,0.01866821073788756
+main/takeoff,components,DATUM + observer only,nrmse,0.010525689108142111,0.02508467727439302,4,5,0.30875294994784647
+main/takeoff,components,DATUM + weights only,nrmse,0.3101192906980984,0.23337545180600688,5,5,0.021028700237615498
+main/takeoff,components,Dense + observer + weights,nrmse,0.3537527964979481,0.711567799338297,3,5,0.23961688294754005
+main/takeoff,components,GP-MPC,nrmse,0.48528735554172703,0.3083827752946019,5,5,0.011975944349178464
+main/takeoff,components,LQR,nrmse,0.016256507113069606,0.3083827752946019,3,5,0.8907161865222704
+main/takeoff,components,Linear MPC,nrmse,0.07259681143258614,0.3083827752946019,3,5,0.5490332885363522
+main/takeoff,components,Linear MPC + MLP,nrmse,0.46680190597665394,0.6231306236796103,4,5,0.10603484838894275
+main/takeoff,components,Offset-free MPC,nrmse,-0.012888009953442947,0.3083827752946019,3,5,0.9132178288077238
+main/takeoff,components,Uncertainty-Aware MPC,nrmse,0.0715827089427197,0.3083827752946019,3,5,0.5543645205012435
+main/takeoff,horizon_10,Dense + observer + weights,nrmse,0.05006865965250031,0.17364230645966097,4,5,0.46823203915201556
+main/takeoff,horizon_10,GP-MPC,nrmse,0.17925294927201946,0.03557941609184812,5,5,0.0001515202712762215
+main/takeoff,horizon_10,LQR,nrmse,-0.6543716312238403,0.03557941609184812,0,5,8.802028173769988e-07
+main/takeoff,horizon_10,Linear MPC,nrmse,0.1845539405150725,0.03557941609184812,5,5,0.00013510296628830505
+main/takeoff,horizon_10,Linear MPC + MLP,nrmse,-0.024831309006349268,0.29894448311403155,2,5,0.8289246679840392
+main/takeoff,horizon_10,Offset-free MPC,nrmse,0.05797012269953798,0.03557941609184812,5,5,0.01062821529668883
+main/takeoff,horizon_10,Uncertainty-Aware MPC,nrmse,0.15097746323923494,0.03557941609184812,5,5,0.0002970062687426612
+main/takeoff,horizon_40,Dense + observer + weights,nrmse,0.06547917156435443,1.1123435858101716,3,5,0.8780988237980671
+main/takeoff,horizon_40,GP-MPC,nrmse,-0.10391005616957294,0.5109896548428398,2,5,0.6025088187108056
+main/takeoff,horizon_40,LQR,nrmse,-0.4071480658398148,0.5109896548428398,1,5,0.09139940677086505
+main/takeoff,horizon_40,Linear MPC,nrmse,-0.30149776685640806,0.5109896548428398,1,5,0.1767268867425347
+main/takeoff,horizon_40,Linear MPC + MLP,nrmse,0.12765718463850306,1.201227849516096,3,5,0.7826297841790631
+main/takeoff,horizon_40,Offset-free MPC,nrmse,-0.24000172095031802,0.5109896548428398,2,5,0.2621986083188865
+main/takeoff,horizon_40,Uncertainty-Aware MPC,nrmse,-0.3075548264060801,0.5109896548428398,1,5,0.17002372460092566
+main/takeoff,input_envelope,Dense + observer + weights,nrmse,0.3217035836254403,0.6237382411828907,4,5,0.2254095890808878
+main/takeoff,input_envelope,GP-MPC,nrmse,0.3580371367266136,0.10052564963228243,5,5,0.0005868771054667229
+main/takeoff,input_envelope,LQR,nrmse,0.44112902956788247,0.10052564963228244,5,5,0.000260485024560627
+main/takeoff,input_envelope,Linear MPC,nrmse,-0.15693839870102075,0.10052564963228243,0,5,0.012305817779203447
+main/takeoff,input_envelope,Linear MPC + MLP,nrmse,0.364495842543162,0.3956048246994644,5,5,0.06276324281266892
+main/takeoff,input_envelope,Offset-free MPC,nrmse,-0.18466829734089016,0.10052564963228243,0,5,0.006980639761380251
+main/takeoff,input_envelope,Uncertainty-Aware MPC,nrmse,-0.1615257580603747,0.10052564963228243,0,5,0.011149778543234462
+main/takeoff,input_jacobian,Dense + observer + weights,nrmse,-0.32146815994816785,0.43968901545959166,1,5,0.11222141484116051
+main/takeoff,input_jacobian,GP-MPC,nrmse,0.541077424931842,0.4788884186078447,5,5,0.0349486759124292
+main/takeoff,input_jacobian,LQR,nrmse,-0.4014041700425925,0.4788884186078447,1,5,0.08049729248878255
+main/takeoff,input_jacobian,Linear MPC,nrmse,-0.345063865723076,0.4788884186078447,1,5,0.11604068033826731
+main/takeoff,input_jacobian,Linear MPC + MLP,nrmse,-0.31455185198492425,0.4597505592263088,2,5,0.13030099001486242
+main/takeoff,input_jacobian,Offset-free MPC,nrmse,-0.430548687109105,0.4788884186078447,1,5,0.06703927815853601
+main/takeoff,input_jacobian,Uncertainty-Aware MPC,nrmse,-0.34607796821294246,0.4788884186078447,1,5,0.11526458098673638
+main/takeoff,logged_wind,DATUM (exact NLP),nrmse,0.5473426981201952,,1,1,
+main/takeoff,logged_wind,Dense + observer + weights,nrmse,0.3537527964979481,0.711567799338297,3,5,0.23961688294754005
+main/takeoff,logged_wind,GP-MPC,nrmse,0.48528735554172703,0.3083827752946019,5,5,0.011975944349178464
+main/takeoff,logged_wind,LQR,nrmse,0.016256507113069606,0.3083827752946019,3,5,0.8907161865222704
+main/takeoff,logged_wind,Linear MPC,nrmse,0.07259681143258614,0.3083827752946019,3,5,0.5490332885363522
+main/takeoff,logged_wind,Linear MPC + MLP,nrmse,0.46680190597665394,0.6231306236796103,4,5,0.10603484838894275
+main/takeoff,logged_wind,Offset-free MPC,nrmse,-0.012888009953442947,0.3083827752946019,3,5,0.9132178288077238
+main/takeoff,logged_wind,Uncertainty-Aware MPC,nrmse,0.0715827089427197,0.3083827752946019,3,5,0.5543645205012435
+main/takeoff,mismatch_0.8,Dense + observer + weights,nrmse,0.06841136934734818,0.4250668735089932,3,5,0.6781113610425821
+main/takeoff,mismatch_0.8,GP-MPC,nrmse,0.14341296259259098,0.22170392813454434,4,5,0.14692229879252774
+main/takeoff,mismatch_0.8,LQR,nrmse,0.230157120177389,0.22170392813454434,5,5,0.04490881538956961
+main/takeoff,mismatch_0.8,Linear MPC,nrmse,-0.12441316647006748,0.22170392813454434,2,5,0.19422028880979691
+main/takeoff,mismatch_0.8,Linear MPC + MLP,nrmse,0.09320539147333698,0.23432919966416593,4,5,0.3314054506605506
+main/takeoff,mismatch_0.8,Offset-free MPC,nrmse,-0.1368266762468265,0.22170392813454434,2,5,0.16177456879758956
+main/takeoff,mismatch_0.8,Uncertainty-Aware MPC,nrmse,-0.12940574013788328,0.22170392813454434,2,5,0.18042471014980555
+main/takeoff,mismatch_1.2,Dense + observer + weights,nrmse,0.32565599008071583,0.913346921695454,3,5,0.37823825049801685
+main/takeoff,mismatch_1.2,GP-MPC,nrmse,0.8289447528161904,0.28171015474265915,5,5,0.0012221471767882817
+main/takeoff,mismatch_1.2,LQR,nrmse,0.4368124110108315,0.28171015474265915,5,5,0.012594881542604046
+main/takeoff,mismatch_1.2,Linear MPC,nrmse,-0.21369058807252372,0.28171015474265915,0,5,0.10294618382064145
+main/takeoff,mismatch_1.2,Linear MPC + MLP,nrmse,0.5019542349442727,0.7401733280885228,4,5,0.13284032706744447
+main/takeoff,mismatch_1.2,Offset-free MPC,nrmse,-0.5192586493487023,0.28171015474265915,0,5,0.006897397353056731
+main/takeoff,mismatch_1.2,Uncertainty-Aware MPC,nrmse,-0.2351711774484726,0.28171015474265915,0,5,0.08133528313180703
+main/takeoff,noise,Dense + observer + weights,nrmse,0.3723206976987772,0.5278357284073047,4,5,0.12177403715819735
+main/takeoff,noise,GP-MPC,nrmse,0.4991692719082888,0.1363558192144901,5,5,0.0005276902247680708
+main/takeoff,noise,LQR,nrmse,0.1706426154173204,0.1363558192144901,5,5,0.025477109716153197
+main/takeoff,noise,Linear MPC,nrmse,0.14500392530148276,0.1363558192144901,5,5,0.04186368749748942
+main/takeoff,noise,Linear MPC + MLP,nrmse,0.5167856839086618,0.47759716398973023,5,5,0.03977450684045479
+main/takeoff,noise,Offset-free MPC,nrmse,0.005962330375765212,0.1363558192144901,2,5,0.9092258317894555
+main/takeoff,noise,Uncertainty-Aware MPC,nrmse,0.1435637879874474,0.1363558192144901,5,5,0.04310491287534684
+main/takeoff,wind_0,Dense + observer + weights,nrmse,0.3800445464943618,0.6692499753318066,3,5,0.19000658463938722
+main/takeoff,wind_0,GP-MPC,nrmse,0.48529766624019766,0.31849666839210433,5,5,0.01336463177858227
+main/takeoff,wind_0,LQR,nrmse,0.012486504580402924,0.31849666839210433,3,5,0.918564015330442
+main/takeoff,wind_0,Linear MPC,nrmse,0.07068888432575463,0.31849666839210433,3,5,0.5710892640396406
+main/takeoff,wind_0,Linear MPC + MLP,nrmse,0.4454755025477929,0.6177427732016966,4,5,0.11582659151347319
+main/takeoff,wind_0,Offset-free MPC,nrmse,-0.02410182429963057,0.31849666839210433,2,5,0.8438546588330486
+main/takeoff,wind_0,Uncertainty-Aware MPC,nrmse,0.05249402713607001,0.31849666839210433,3,5,0.670987073821151
+main/takeoff,wind_10,Dense + observer + weights,nrmse,0.07347320524466774,0.4444540808789494,3,5,0.6700837855522246
+main/takeoff,wind_10,GP-MPC,nrmse,0.19972680414613642,0.19808867871175873,4,5,0.04884114724257445
+main/takeoff,wind_10,LQR,nrmse,0.5081646482410092,0.19808867871175873,5,5,0.002053972435622287
+main/takeoff,wind_10,Linear MPC,nrmse,-0.12866632727197058,0.19808867871175873,1,5,0.1456594476318813
+main/takeoff,wind_10,Linear MPC + MLP,nrmse,0.15309408380563946,0.6034369550775028,3,5,0.5200358158205858
+main/takeoff,wind_10,Offset-free MPC,nrmse,-0.2133433224464103,0.19808867871175873,0,5,0.04032788861528057
+main/takeoff,wind_10,Uncertainty-Aware MPC,nrmse,-0.14023857465125222,0.19808867871175873,1,5,0.12077572246388292
+main/takeoff,wind_15,Dense + observer + weights,nrmse,0.1019845189032218,0.4418946633171884,3,5,0.55653689420403
+main/takeoff,wind_15,GP-MPC,nrmse,0.20647004817846212,0.15425415277665397,5,5,0.020540952574133436
+main/takeoff,wind_15,LQR,nrmse,0.4990864010300523,0.15425415277665397,5,5,0.0008499359211260232
+main/takeoff,wind_15,Linear MPC,nrmse,-0.03619794447849358,0.15425415277665397,2,5,0.5502412799162717
+main/takeoff,wind_15,Linear MPC + MLP,nrmse,0.10205418690347279,0.41229003055889724,3,5,0.5296967871998298
+main/takeoff,wind_15,Offset-free MPC,nrmse,-0.16481969858786064,0.15425415277665397,0,5,0.04128255182865262
+main/takeoff,wind_15,Uncertainty-Aware MPC,nrmse,-0.047958374550245784,0.15425415277665397,2,5,0.4367065919761934
+main/takeoff,wind_5,Dense + observer + weights,nrmse,0.2896519410472206,0.6239480212095693,4,5,0.2669249753272033
+main/takeoff,wind_5,GP-MPC,nrmse,0.2847008903331216,0.22147183372274432,5,5,0.023394458118307954
+main/takeoff,wind_5,LQR,nrmse,0.5970638886563135,0.22147183372274432,5,5,0.0017037139070770419
+main/takeoff,wind_5,Linear MPC,nrmse,-0.06581242740846505,0.22147183372274432,2,5,0.4557052893615963
+main/takeoff,wind_5,Linear MPC + MLP,nrmse,0.3038137568000102,0.6507259653627508,3,5,0.2646104982205854
+main/takeoff,wind_5,Offset-free MPC,nrmse,-0.15566402650017164,0.22147183372274432,1,5,0.12275182590180651
+main/takeoff,wind_5,Uncertainty-Aware MPC,nrmse,-0.07534693033125528,0.22147183372274432,2,5,0.39836060465276263
+main/takeoff,wind_preview,Dense + observer + weights,nrmse,0.35385571694250795,0.6936603627795488,3,5,0.22962081845731333
+main/takeoff,wind_preview,GP-MPC,nrmse,0.4606891346463273,0.30659300353294633,5,5,0.014009555819508414
+main/takeoff,wind_preview,LQR,nrmse,0.014991621632731688,0.30659300353294633,3,5,0.8985682382631741
+main/takeoff,wind_preview,Linear MPC,nrmse,0.07133192595224822,0.30659300353294633,3,5,0.5534913730246324
+main/takeoff,wind_preview,Linear MPC + MLP,nrmse,0.4308326152930384,0.7052703279512048,3,5,0.16511500950456037
+main/takeoff,wind_preview,Offset-free MPC,nrmse,-0.014152895433780866,0.30659300353294633,3,5,0.9042031935472266
+main/takeoff,wind_preview,Uncertainty-Aware MPC,nrmse,0.07031782346238177,0.30659300353294633,3,5,0.5588838379130847
+gate_gain_0.05/takeoff,logged_wind,Dense + observer + weights,energy_wh,-4.453742076700166,,0,1,
+gate_gain_0.05/takeoff,logged_wind,GP-MPC,energy_wh,4.270321863833381,,1,1,
+gate_gain_0.05/takeoff,logged_wind,LQR,energy_wh,-23.734775582134255,,0,1,
+gate_gain_0.05/takeoff,logged_wind,Linear MPC,energy_wh,2.02782150980007,,1,1,
+gate_gain_0.05/takeoff,logged_wind,Linear MPC + MLP,energy_wh,-1.5929383531817436,,0,1,
+gate_gain_0.05/takeoff,logged_wind,Offset-free MPC,energy_wh,4.871623417831287,,1,1,
+gate_gain_0.05/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,2.5059657171937175,,1,1,
+gate_gain_0.20/takeoff,logged_wind,Dense + observer + weights,energy_wh,-4.453742076700166,,0,1,
+gate_gain_0.20/takeoff,logged_wind,GP-MPC,energy_wh,4.270321863833381,,1,1,
+gate_gain_0.20/takeoff,logged_wind,LQR,energy_wh,-23.734775582134255,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Linear MPC,energy_wh,2.02782150980007,,1,1,
+gate_gain_0.20/takeoff,logged_wind,Linear MPC + MLP,energy_wh,-1.5929383531817436,,0,1,
+gate_gain_0.20/takeoff,logged_wind,Offset-free MPC,energy_wh,4.871623417831287,,1,1,
+gate_gain_0.20/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,2.5059657171937175,,1,1,
+ned_nominal/takeoff,logged_wind,Dense + observer + weights,energy_wh,30.04895209332941,,1,1,
+ned_nominal/takeoff,logged_wind,GP-MPC,energy_wh,32.52358450782785,,1,1,
+ned_nominal/takeoff,logged_wind,LQR,energy_wh,-4.6552235679883935,,0,1,
+ned_nominal/takeoff,logged_wind,Linear MPC,energy_wh,30.2429066553577,,1,1,
+ned_nominal/takeoff,logged_wind,Linear MPC + MLP,energy_wh,30.475101561541642,,1,1,
+ned_nominal/takeoff,logged_wind,Offset-free MPC,energy_wh,32.902162472070714,,1,1,
+ned_nominal/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,30.712831375420983,,1,1,
+held_plant43/landing,logged_wind,Dense + observer + weights,energy_wh,25.343879617148357,,1,1,
+held_plant43/landing,logged_wind,GP-MPC,energy_wh,-3.630473581049067,,0,1,
+held_plant43/landing,logged_wind,LQR,energy_wh,14.609711357731467,,1,1,
+held_plant43/landing,logged_wind,Linear MPC,energy_wh,-3.68012927689529,,0,1,
+held_plant43/landing,logged_wind,Linear MPC + MLP,energy_wh,23.979408517732164,,1,1,
+held_plant43/landing,logged_wind,Offset-free MPC,energy_wh,-4.902890636408891,,0,1,
+held_plant43/landing,logged_wind,Uncertainty-Aware MPC,energy_wh,-4.221813351991042,,0,1,
+held_plant43/takeoff,logged_wind,Dense + observer + weights,energy_wh,18.457425394919916,,1,1,
+held_plant43/takeoff,logged_wind,GP-MPC,energy_wh,12.10095222149124,,1,1,
+held_plant43/takeoff,logged_wind,LQR,energy_wh,-3.3657868659945542,,0,1,
+held_plant43/takeoff,logged_wind,Linear MPC,energy_wh,15.51345667244788,,1,1,
+held_plant43/takeoff,logged_wind,Linear MPC + MLP,energy_wh,20.18955690157552,,1,1,
+held_plant43/takeoff,logged_wind,Offset-free MPC,energy_wh,17.914711211910934,,1,1,
+held_plant43/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,15.257165412149675,,1,1,
+held_plant44/landing,logged_wind,Dense + observer + weights,energy_wh,-5.10829826107652,,0,1,
+held_plant44/landing,logged_wind,GP-MPC,energy_wh,-17.2672439212444,,0,1,
+held_plant44/landing,logged_wind,LQR,energy_wh,6.283012204914034,,1,1,
+held_plant44/landing,logged_wind,Linear MPC,energy_wh,-0.499570115330652,,0,1,
+held_plant44/landing,logged_wind,Linear MPC + MLP,energy_wh,-5.508381945631847,,0,1,
+held_plant44/landing,logged_wind,Offset-free MPC,energy_wh,-3.863264597475414,,0,1,
+held_plant44/landing,logged_wind,Uncertainty-Aware MPC,energy_wh,0.07002074639903455,,1,1,
+held_plant44/takeoff,logged_wind,Dense + observer + weights,energy_wh,-3.3067607758692574,,0,1,
+held_plant44/takeoff,logged_wind,GP-MPC,energy_wh,-2.0529613520688983,,0,1,
+held_plant44/takeoff,logged_wind,LQR,energy_wh,-6.529892904597197,,0,1,
+held_plant44/takeoff,logged_wind,Linear MPC,energy_wh,6.058365999922678,,1,1,
+held_plant44/takeoff,logged_wind,Linear MPC + MLP,energy_wh,15.638461326242819,,1,1,
+held_plant44/takeoff,logged_wind,Offset-free MPC,energy_wh,7.7297082161919235,,1,1,
+held_plant44/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,5.367053332283973,,1,1,
+held_plant45/landing,logged_wind,Dense + observer + weights,energy_wh,12.94562149312182,,1,1,
+held_plant45/landing,logged_wind,GP-MPC,energy_wh,4.703768160603893,,1,1,
+held_plant45/landing,logged_wind,LQR,energy_wh,15.33681898979712,,1,1,
+held_plant45/landing,logged_wind,Linear MPC,energy_wh,2.508433723531615,,1,1,
+held_plant45/landing,logged_wind,Linear MPC + MLP,energy_wh,7.939921511079472,,1,1,
+held_plant45/landing,logged_wind,Offset-free MPC,energy_wh,-0.06760173106471967,,0,1,
+held_plant45/landing,logged_wind,Uncertainty-Aware MPC,energy_wh,2.113141855893364,,1,1,
+held_plant45/takeoff,logged_wind,Dense + observer + weights,energy_wh,25.084367284416206,,1,1,
+held_plant45/takeoff,logged_wind,GP-MPC,energy_wh,15.914564677406585,,1,1,
+held_plant45/takeoff,logged_wind,LQR,energy_wh,-5.76929450850162,,0,1,
+held_plant45/takeoff,logged_wind,Linear MPC,energy_wh,4.858235544765183,,1,1,
+held_plant45/takeoff,logged_wind,Linear MPC + MLP,energy_wh,24.737693772593833,,1,1,
+held_plant45/takeoff,logged_wind,Offset-free MPC,energy_wh,17.577487520086866,,1,1,
+held_plant45/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,1.5507862706643536,,1,1,
+held_plant46/landing,logged_wind,Dense + observer + weights,energy_wh,-0.020276613796205822,,0,1,
+held_plant46/landing,logged_wind,GP-MPC,energy_wh,-6.006818286754616,,0,1,
+held_plant46/landing,logged_wind,LQR,energy_wh,11.05658165259656,,1,1,
+held_plant46/landing,logged_wind,Linear MPC,energy_wh,1.6620563442852294,,1,1,
+held_plant46/landing,logged_wind,Linear MPC + MLP,energy_wh,0.16525361359594726,,1,1,
+held_plant46/landing,logged_wind,Offset-free MPC,energy_wh,1.140846012790444,,1,1,
+held_plant46/landing,logged_wind,Uncertainty-Aware MPC,energy_wh,1.812621132128175,,1,1,
+held_plant46/takeoff,logged_wind,Dense + observer + weights,energy_wh,-4.787925186870073,,0,1,
+held_plant46/takeoff,logged_wind,GP-MPC,energy_wh,0.8154390641877391,,1,1,
+held_plant46/takeoff,logged_wind,LQR,energy_wh,-9.081737750753234,,0,1,
+held_plant46/takeoff,logged_wind,Linear MPC,energy_wh,-2.7734121865325,,0,1,
+held_plant46/takeoff,logged_wind,Linear MPC + MLP,energy_wh,4.092522021722392,,1,1,
+held_plant46/takeoff,logged_wind,Offset-free MPC,energy_wh,-4.902501305208894,,0,1,
+held_plant46/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,-2.8402028728240154,,0,1,
+main/landing,alt_k1,Dense + observer + weights,energy_wh,-2.601589531281821,8.220521500726411,2,5,0.42919247843659625
+main/landing,alt_k1,GP-MPC,energy_wh,13.180001258951744,2.4343433271701618,5,5,0.00011411820352172857
+main/landing,alt_k1,LQR,energy_wh,10.676521360916386,2.4343433271701618,5,5,0.00026105071467713846
+main/landing,alt_k1,Linear MPC,energy_wh,9.044877024160176,2.4343433271701618,5,5,0.0004981765559624429
+main/landing,alt_k1,Linear MPC + MLP,energy_wh,-3.427882009747365,9.974724289326636,1,5,0.3940419750545808
+main/landing,alt_k1,Offset-free MPC,energy_wh,1.9338474155918817,2.4343433271701613,4,5,0.09207481340274416
+main/landing,alt_k1,Uncertainty-Aware MPC,energy_wh,8.657363066113295,2.4343433271701618,5,5,0.0005902712630256499
+main/landing,alt_k2,Dense + observer + weights,energy_wh,-4.174983975262995,11.001159271657952,2,5,0.35147192860735343
+main/landing,alt_k2,GP-MPC,energy_wh,9.23905891622628,3.4571473072813728,5,5,0.0017608188926284986
+main/landing,alt_k2,LQR,energy_wh,6.126394279654808,3.4571473072813728,5,5,0.007928685220983103
+main/landing,alt_k2,Linear MPC,energy_wh,9.662796582660096,3.4571473072813728,5,5,0.0014860863653330663
+main/landing,alt_k2,Linear MPC + MLP,energy_wh,-8.88994339813189,8.7683355825366,0,5,0.048074177836555314
+main/landing,alt_k2,Offset-free MPC,energy_wh,2.810928059749938,3.4571473072813728,4,5,0.08692392978930503
+main/landing,alt_k2,Uncertainty-Aware MPC,energy_wh,8.299107433461426,3.4571473072813728,5,5,0.0026328229004393606
+main/landing,alt_symmetric,Dense + observer + weights,energy_wh,3.458102052688036,8.536750063327394,4,5,0.3236422689358582
+main/landing,alt_symmetric,GP-MPC,energy_wh,20.40570207213606,1.1845863723389303,5,5,1.1433809842917905e-06
+main/landing,alt_symmetric,LQR,energy_wh,16.72642322363098,1.1845863723389303,5,5,2.5291116485683582e-06
+main/landing,alt_symmetric,Linear MPC,energy_wh,4.445365118323322,1.1845863723389303,5,5,0.0004793152718117872
+main/landing,alt_symmetric,Linear MPC + MLP,energy_wh,0.51164478069527,8.972014264734291,2,5,0.8818674107846185
+main/landing,alt_symmetric,Offset-free MPC,energy_wh,-0.10199101829269494,1.1845863723389303,2,5,0.8228171936794345
+main/landing,alt_symmetric,Uncertainty-Aware MPC,energy_wh,5.021197917123656,1.1845863723389303,5,5,0.0002982717900743456
+main/landing,components,DATUM (residual only),energy_wh,3.2481943348533604,3.223736497138457,4,5,0.04893564999297093
+main/landing,components,DATUM + observer only,energy_wh,0.31976187364449943,0.2772320037809792,5,5,0.032826368699778494
+main/landing,components,DATUM + weights only,energy_wh,2.73124167938372,4.028786244091158,4,5,0.13293668651968088
+main/landing,components,Dense + observer + weights,energy_wh,-7.50881778051612,11.970214841749327,1,5,0.15653747577309826
+main/landing,components,GP-MPC,energy_wh,6.84653134519302,3.1471496244929726,5,5,0.0037889034905462643
+main/landing,components,LQR,energy_wh,2.615559617066728,3.1471496244929726,4,5,0.08226051116619455
+main/landing,components,Linear MPC,energy_wh,6.848715083679322,3.1471496244929726,5,5,0.0037844724756078596
+main/landing,components,Linear MPC + MLP,energy_wh,-12.065552524305337,10.906768196167992,0,5,0.037241142047011976
+main/landing,components,Offset-free MPC,energy_wh,5.322410255220602,3.1471496244929726,5,5,0.009339665351175553
+main/landing,components,Uncertainty-Aware MPC,energy_wh,4.766778645924637,3.1471496244929726,5,5,0.013637601040820886
+main/landing,horizon_10,Dense + observer + weights,energy_wh,-3.5785113875739682,8.387047441701148,2,5,0.301741439353081
+main/landing,horizon_10,GP-MPC,energy_wh,-7.032018648945038,0.9803583515854088,0,5,3.75101896986891e-05
+main/landing,horizon_10,LQR,energy_wh,25.557999155972947,0.9803583515854088,5,5,2.1831042143985875e-07
+main/landing,horizon_10,Linear MPC,energy_wh,-4.0415503488869415,0.9803583515854088,0,5,0.0003324753983535847
+main/landing,horizon_10,Linear MPC + MLP,energy_wh,-2.2753786947951475,8.160046940214851,2,5,0.4820300929068583
+main/landing,horizon_10,Offset-free MPC,energy_wh,-4.4975566511224745,0.9803583515854088,0,5,0.00021887169700232913
+main/landing,horizon_10,Uncertainty-Aware MPC,energy_wh,-3.7235800866703967,0.9803583515854088,0,5,0.0004573983637136526
+main/landing,horizon_40,Dense + observer + weights,energy_wh,5.1627931861940635,19.30553069143353,3,5,0.4990242058154332
+main/landing,horizon_40,GP-MPC,energy_wh,18.522746304916804,13.973418811816574,5,5,0.021197024678518427
+main/landing,horizon_40,LQR,energy_wh,12.16314478709592,13.973418811816574,4,5,0.07301905525934181
+main/landing,horizon_40,Linear MPC,energy_wh,12.191757183464016,13.973418811816574,4,5,0.0725714732933746
+main/landing,horizon_40,Linear MPC + MLP,energy_wh,-2.8819292734011297,15.527883459316556,2,5,0.6335133849809371
+main/landing,horizon_40,Offset-free MPC,energy_wh,10.722039585130954,13.973418811816574,3,5,0.10016136388628394
+main/landing,horizon_40,Uncertainty-Aware MPC,energy_wh,11.949105417100267,13.973418811816574,4,5,0.07646833551496025
+main/landing,input_envelope,Dense + observer + weights,energy_wh,-0.029961653078670734,9.57131227569743,1,5,0.9934816480587272
+main/landing,input_envelope,GP-MPC,energy_wh,6.0262736069604745,3.4708803235948102,5,5,0.008519494088078637
+main/landing,input_envelope,LQR,energy_wh,-2.0241634946288243,3.4708803235948102,2,5,0.18072134116427988
+main/landing,input_envelope,Linear MPC,energy_wh,7.00633912153994,3.4708803235948102,5,5,0.004977488191625396
+main/landing,input_envelope,Linear MPC + MLP,energy_wh,-0.6851640240553237,6.222530146966831,1,5,0.7750714261040742
+main/landing,input_envelope,Offset-free MPC,energy_wh,5.769827180829404,3.4708803235948102,5,5,0.009915076830308636
+main/landing,input_envelope,Uncertainty-Aware MPC,energy_wh,7.689033728577985,3.4708803235948102,5,5,0.003544555761928327
+main/landing,input_jacobian,Dense + observer + weights,energy_wh,-4.709053689697365,13.200311751381388,1,5,0.37801470310078816
+main/landing,input_jacobian,GP-MPC,energy_wh,-0.7158885279275197,12.847806978857767,3,5,0.8845458777698635
+main/landing,input_jacobian,LQR,energy_wh,15.637693119620144,12.847806978857767,4,5,0.027802237491505958
+main/landing,input_jacobian,Linear MPC,energy_wh,19.87084858623274,12.847806978857767,5,5,0.012704385490416937
+main/landing,input_jacobian,Linear MPC + MLP,energy_wh,-4.44001562934615,14.598440155221967,1,5,0.44597135141025407
+main/landing,input_jacobian,Offset-free MPC,energy_wh,18.34454375777402,12.847806978857767,5,5,0.01661766129681722
+main/landing,input_jacobian,Uncertainty-Aware MPC,energy_wh,17.788912148478055,12.847806978857767,5,5,0.018392942316360426
+main/landing,logged_wind,Dense + observer + weights,energy_wh,-7.50881778051612,11.970214841749327,1,5,0.15653747577309826
+main/landing,logged_wind,GP-MPC,energy_wh,6.84653134519302,3.1471496244929726,5,5,0.0037889034905462643
+main/landing,logged_wind,LQR,energy_wh,2.615559617066728,3.1471496244929726,4,5,0.08226051116619455
+main/landing,logged_wind,Linear MPC,energy_wh,6.848715083679322,3.1471496244929726,5,5,0.0037844724756078596
+main/landing,logged_wind,Linear MPC + MLP,energy_wh,-12.065552524305337,10.906768196167992,0,5,0.037241142047011976
+main/landing,logged_wind,Offset-free MPC,energy_wh,5.322410255220602,3.1471496244929726,5,5,0.009339665351175553
+main/landing,logged_wind,Uncertainty-Aware MPC,energy_wh,4.766778645924637,3.1471496244929726,5,5,0.013637601040820886
+main/landing,mismatch_0.8,Dense + observer + weights,energy_wh,-12.764009719111133,19.31847853812989,1,5,0.14050187348402046
+main/landing,mismatch_0.8,GP-MPC,energy_wh,5.0039232382965775,5.345534666989655,4,5,0.060110493827323
+main/landing,mismatch_0.8,LQR,energy_wh,-4.498088754578392,5.345534666989655,1,5,0.0797016242748478
+main/landing,mismatch_0.8,Linear MPC,energy_wh,7.195650783770224,5.345534666989655,5,5,0.020166839051370473
+main/landing,mismatch_0.8,Linear MPC + MLP,energy_wh,-10.418318054000206,15.793938184884011,1,5,0.14098924993539155
+main/landing,mismatch_0.8,Offset-free MPC,energy_wh,7.171593432708155,5.345534666989655,5,5,0.020387401104805598
+main/landing,mismatch_0.8,Uncertainty-Aware MPC,energy_wh,8.637767514019144,5.345534666989655,5,5,0.010935850690364485
+main/landing,mismatch_1.2,Dense + observer + weights,energy_wh,-5.027957732370737,14.095909534800555,2,5,0.3780650561940232
+main/landing,mismatch_1.2,GP-MPC,energy_wh,2.89699429603926,3.254981127291804,4,5,0.06886626336152867
+main/landing,mismatch_1.2,LQR,energy_wh,4.109023353035525,3.254981127291804,5,5,0.024785326261584334
+main/landing,mismatch_1.2,Linear MPC,energy_wh,4.085807634983823,3.254981127291804,5,5,0.02523421251857832
+main/landing,mismatch_1.2,Linear MPC + MLP,energy_wh,-11.952129125493732,9.200432034884319,0,5,0.022620182515511966
+main/landing,mismatch_1.2,Offset-free MPC,energy_wh,1.9880766604811129,3.254981127291804,4,5,0.16516664428426328
+main/landing,mismatch_1.2,Uncertainty-Aware MPC,energy_wh,3.063703816542464,3.254981127291804,5,5,0.05921505787177741
+main/landing,noise,Dense + observer + weights,energy_wh,-7.251856546189034,9.831222269805163,0,5,0.10993922318967973
+main/landing,noise,GP-MPC,energy_wh,9.363948107333496,2.9980186523339722,5,5,0.0009730702669387476
+main/landing,noise,LQR,energy_wh,4.690249312084366,2.9980186523339722,5,5,0.012218244544614188
+main/landing,noise,Linear MPC,energy_wh,10.533325316091439,2.9980186523339722,5,5,0.0006186431299007107
+main/landing,noise,Linear MPC + MLP,energy_wh,-8.732434924134866,8.931245088302312,0,5,0.05328100514545201
+main/landing,noise,Offset-free MPC,energy_wh,3.0653210829300592,2.9980186523339722,5,5,0.04692588966110959
+main/landing,noise,Uncertainty-Aware MPC,energy_wh,9.051061267556985,2.9980186523339722,5,5,0.001108178911002691
+main/landing,wind_0,Dense + observer + weights,energy_wh,-7.425492936902953,12.245961689439532,1,5,0.16755906712771024
+main/landing,wind_0,GP-MPC,energy_wh,7.111957451879464,3.2024022077714966,5,5,0.0035122264476641993
+main/landing,wind_0,LQR,energy_wh,2.585766986833066,3.2024022077714966,4,5,0.08844232376631747
+main/landing,wind_0,Linear MPC,energy_wh,6.881277889849395,3.2024022077714966,5,5,0.003964244990710579
+main/landing,wind_0,Linear MPC + MLP,energy_wh,-11.861165198471781,11.014144398281314,0,5,0.04033963117117489
+main/landing,wind_0,Offset-free MPC,energy_wh,5.156712461823362,3.2024022077714966,5,5,0.011067785127792548
+main/landing,wind_0,Uncertainty-Aware MPC,energy_wh,4.619226692298804,3.2024022077714966,5,5,0.01606564120692346
+main/landing,wind_10,Dense + observer + weights,energy_wh,-6.406209594649612,15.88831779883353,2,5,0.32561907105813753
+main/landing,wind_10,GP-MPC,energy_wh,8.514738896515006,2.8050106057658755,5,5,0.0010852951941569436
+main/landing,wind_10,LQR,energy_wh,3.822534707145408,2.8050106057658755,5,5,0.0193753959129012
+main/landing,wind_10,Linear MPC,energy_wh,9.402216916684566,2.8050106057658755,5,5,0.0007418242388468006
+main/landing,wind_10,Linear MPC + MLP,energy_wh,-10.415319933900928,12.531544144754879,1,5,0.08225052425339661
+main/landing,wind_10,Offset-free MPC,energy_wh,5.382486480846481,2.8050106057658755,5,5,0.005974611795529699
+main/landing,wind_10,Uncertainty-Aware MPC,energy_wh,6.591934002468321,2.8050106057658755,5,5,0.0028494404996822985
+main/landing,wind_15,Dense + observer + weights,energy_wh,-7.672914895959752,17.305310074417896,1,5,0.285743910406079
+main/landing,wind_15,GP-MPC,energy_wh,11.292229335454437,4.082506649926019,5,5,0.0015460370731753268
+main/landing,wind_15,LQR,energy_wh,2.843102679380415,4.082506649926019,4,5,0.1253032658651937
+main/landing,wind_15,Linear MPC,energy_wh,7.39975628111619,4.082506649926019,5,5,0.007320843545862734
+main/landing,wind_15,Linear MPC + MLP,energy_wh,-16.008974743869032,7.847989427802212,0,5,0.0047918479813126936
+main/landing,wind_15,Offset-free MPC,energy_wh,2.2255798867479513,4.082506649926019,4,5,0.20468964980302817
+main/landing,wind_15,Uncertainty-Aware MPC,energy_wh,6.5993195728329255,4.082506649926019,5,5,0.010921822149558407
+main/landing,wind_5,Dense + observer + weights,energy_wh,-6.482669548487702,13.869895719657508,2,5,0.2641715060538616
+main/landing,wind_5,GP-MPC,energy_wh,7.468193496649739,3.0392685787186147,5,5,0.002413407000226803
+main/landing,wind_5,LQR,energy_wh,2.265985127006793,3.0392685787186147,4,5,0.10722626390114658
+main/landing,wind_5,Linear MPC,energy_wh,6.964514029671385,3.0392685787186147,5,5,0.003128697167680687
+main/landing,wind_5,Linear MPC + MLP,energy_wh,-10.577724115853423,12.811821085611388,1,5,0.08364540553205427
+main/landing,wind_5,Offset-free MPC,energy_wh,5.292890063360062,3.0392685787186147,5,5,0.008429495540439575
+main/landing,wind_5,Uncertainty-Aware MPC,energy_wh,4.979201535290272,3.0392685787186147,5,5,0.010428531968447409
+main/landing,wind_preview,Dense + observer + weights,energy_wh,-6.585226322081242,12.77351553263312,2,5,0.2255794464241621
+main/landing,wind_preview,GP-MPC,energy_wh,7.143974304426291,3.373954600149621,5,5,0.004183496521856461
+main/landing,wind_preview,LQR,energy_wh,2.717732579869865,3.373954600149621,4,5,0.0889729505763419
+main/landing,wind_preview,Linear MPC,energy_wh,6.950888046482459,3.373954600149621,5,5,0.004622753629540499
+main/landing,wind_preview,Linear MPC + MLP,energy_wh,-12.006406926780677,10.959890752992298,0,5,0.03834372742074975
+main/landing,wind_preview,Offset-free MPC,energy_wh,5.424583218023739,3.373954600149621,5,5,0.011126654728889273
+main/landing,wind_preview,Uncertainty-Aware MPC,energy_wh,4.868951608727774,3.373954600149621,5,5,0.01604068611256723
+plant43/landing,logged_wind,Dense + observer + weights,energy_wh,38.1609806245736,,1,1,
+plant43/landing,logged_wind,GP-MPC,energy_wh,-4.395635649604742,,0,1,
+plant43/landing,logged_wind,LQR,energy_wh,13.73836820895946,,1,1,
+plant43/landing,logged_wind,Linear MPC,energy_wh,-4.411089526595148,,0,1,
+plant43/landing,logged_wind,Linear MPC + MLP,energy_wh,30.933335310729678,,1,1,
+plant43/landing,logged_wind,Offset-free MPC,energy_wh,-5.788513087081116,,0,1,
+plant43/landing,logged_wind,Uncertainty-Aware MPC,energy_wh,-5.05350562569506,,0,1,
+plant43/takeoff,logged_wind,Dense + observer + weights,energy_wh,-8.139408764870844,,0,1,
+plant43/takeoff,logged_wind,GP-MPC,energy_wh,-16.051794757157488,,0,1,
+plant43/takeoff,logged_wind,LQR,energy_wh,-25.992566562148447,,0,1,
+plant43/takeoff,logged_wind,Linear MPC,energy_wh,-14.817841888994494,,0,1,
+plant43/takeoff,logged_wind,Linear MPC + MLP,energy_wh,-7.536474136655251,,0,1,
+plant43/takeoff,logged_wind,Offset-free MPC,energy_wh,-12.473930910543942,,0,1,
+plant43/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,-14.27342491739644,,0,1,
+plant44/landing,logged_wind,Dense + observer + weights,energy_wh,-4.077644022025428,,0,1,
+plant44/landing,logged_wind,GP-MPC,energy_wh,-17.69013983513549,,0,1,
+plant44/landing,logged_wind,LQR,energy_wh,7.861638656049138,,1,1,
+plant44/landing,logged_wind,Linear MPC,energy_wh,0.7745410517171258,,1,1,
+plant44/landing,logged_wind,Linear MPC + MLP,energy_wh,-3.670261763228339,,0,1,
+plant44/landing,logged_wind,Offset-free MPC,energy_wh,-1.7889019477388999,,0,1,
+plant44/landing,logged_wind,Uncertainty-Aware MPC,energy_wh,-1.0554799366648346,,0,1,
+plant44/takeoff,logged_wind,Dense + observer + weights,energy_wh,-17.54770349933868,,0,1,
+plant44/takeoff,logged_wind,GP-MPC,energy_wh,-5.790178578596553,,0,1,
+plant44/takeoff,logged_wind,LQR,energy_wh,-17.5462436043464,,0,1,
+plant44/takeoff,logged_wind,Linear MPC,energy_wh,-18.92508908794303,,0,1,
+plant44/takeoff,logged_wind,Linear MPC + MLP,energy_wh,6.1406779930106765,,1,1,
+plant44/takeoff,logged_wind,Offset-free MPC,energy_wh,-16.414244056234743,,0,1,
+plant44/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,-5.167922905814052,,0,1,
+plant45/landing,logged_wind,Dense + observer + weights,energy_wh,-7.201526414062151,,0,1,
+plant45/landing,logged_wind,GP-MPC,energy_wh,-4.065343812147322,,0,1,
+plant45/landing,logged_wind,LQR,energy_wh,-3.0701194707644426,,0,1,
+plant45/landing,logged_wind,Linear MPC,energy_wh,-1.5472473586999556,,0,1,
+plant45/landing,logged_wind,Linear MPC + MLP,energy_wh,-6.296596153588993,,0,1,
+plant45/landing,logged_wind,Offset-free MPC,energy_wh,-3.5011038835007895,,0,1,
+plant45/landing,logged_wind,Uncertainty-Aware MPC,energy_wh,-1.339021164710804,,0,1,
+plant45/takeoff,logged_wind,Dense + observer + weights,energy_wh,37.173793125465345,,1,1,
+plant45/takeoff,logged_wind,GP-MPC,energy_wh,18.385073863804216,,1,1,
+plant45/takeoff,logged_wind,LQR,energy_wh,5.0884746741223115,,1,1,
+plant45/takeoff,logged_wind,Linear MPC,energy_wh,19.074993291814316,,1,1,
+plant45/takeoff,logged_wind,Linear MPC + MLP,energy_wh,33.783185025705315,,1,1,
+plant45/takeoff,logged_wind,Offset-free MPC,energy_wh,26.92075013160928,,1,1,
+plant45/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,15.538236674489509,,1,1,
+plant46/landing,logged_wind,Dense + observer + weights,energy_wh,-0.019847203900919652,,0,1,
+plant46/landing,logged_wind,GP-MPC,energy_wh,-10.33408929362924,,0,1,
+plant46/landing,logged_wind,LQR,energy_wh,11.309619156822496,,1,1,
+plant46/landing,logged_wind,Linear MPC,energy_wh,1.159733101349726,,1,1,
+plant46/landing,logged_wind,Linear MPC + MLP,energy_wh,-0.01070401135812915,,0,1,
+plant46/landing,logged_wind,Offset-free MPC,energy_wh,1.1554499055296148,,1,1,
+plant46/landing,logged_wind,Uncertainty-Aware MPC,energy_wh,1.296379293283369,,1,1,
+plant46/takeoff,logged_wind,Dense + observer + weights,energy_wh,-2.974870514299436,,0,1,
+plant46/takeoff,logged_wind,GP-MPC,energy_wh,4.294595203771358,,1,1,
+plant46/takeoff,logged_wind,LQR,energy_wh,-8.316256657984063,,0,1,
+plant46/takeoff,logged_wind,Linear MPC,energy_wh,-1.9534966188566543,,0,1,
+plant46/takeoff,logged_wind,Linear MPC + MLP,energy_wh,5.463242938215458,,1,1,
+plant46/takeoff,logged_wind,Offset-free MPC,energy_wh,-4.086560862951146,,0,1,
+plant46/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,-2.016309027475746,,0,1,
+main/takeoff,alt_k1,Dense + observer + weights,energy_wh,0.107209288823681,7.255257907220481,2,5,0.9692406140116173
+main/takeoff,alt_k1,GP-MPC,energy_wh,4.617965871576763,6.692275392899967,4,5,0.12787822615371333
+main/takeoff,alt_k1,LQR,energy_wh,-26.094649764651365,6.692275392899967,0,5,0.0004130245337655796
+main/takeoff,alt_k1,Linear MPC,energy_wh,1.3421830460840867,6.692275392899967,3,5,0.6073233647464434
+main/takeoff,alt_k1,Linear MPC + MLP,energy_wh,-2.3368819631980005,5.61484106021648,1,5,0.31219011955542536
+main/takeoff,alt_k1,Offset-free MPC,energy_wh,2.486558294942695,6.692275392899967,4,5,0.3605451485504693
+main/takeoff,alt_k1,Uncertainty-Aware MPC,energy_wh,1.4538564692340317,6.692275392899967,3,5,0.5789289895319001
+main/takeoff,alt_k2,Dense + observer + weights,energy_wh,-0.542484564212866,10.348647502440773,1,5,0.8913214188639526
+main/takeoff,alt_k2,GP-MPC,energy_wh,2.8333989487683717,4.0856254449032665,4,5,0.12647178344248905
+main/takeoff,alt_k2,LQR,energy_wh,-21.48500927810845,4.0856254449032665,0,5,0.00012800461547869262
+main/takeoff,alt_k2,Linear MPC,energy_wh,5.353682455714145,4.0856254449032665,5,5,0.022000202554365515
+main/takeoff,alt_k2,Linear MPC + MLP,energy_wh,1.4267620897235815,13.639583757225962,1,5,0.7859233004258752
+main/takeoff,alt_k2,Offset-free MPC,energy_wh,7.341852297513109,4.0856254449032665,5,5,0.007547609525139322
+main/takeoff,alt_k2,Uncertainty-Aware MPC,energy_wh,5.698644845184456,4.0856254449032665,5,5,0.017953830264957293
+main/takeoff,alt_symmetric,Dense + observer + weights,energy_wh,-1.8158047636330998,11.215103916175488,2,5,0.6763345357803505
+main/takeoff,alt_symmetric,GP-MPC,energy_wh,11.404828811232072,4.330936834472271,5,5,0.0018614713982587298
+main/takeoff,alt_symmetric,LQR,energy_wh,-26.98627147369337,4.330936834472271,0,5,6.551465435983591e-05
+main/takeoff,alt_symmetric,Linear MPC,energy_wh,9.263039033843633,4.330936834472271,5,5,0.004032367251871738
+main/takeoff,alt_symmetric,Linear MPC + MLP,energy_wh,-2.733912616856859,8.383217626010826,2,5,0.4164357781216036
+main/takeoff,alt_symmetric,Offset-free MPC,energy_wh,7.9062485417871216,4.330936834472271,5,5,0.007138011787355351
+main/takeoff,alt_symmetric,Uncertainty-Aware MPC,energy_wh,9.72297844001848,4.330936834472271,5,5,0.0033748153151794674
+main/takeoff,components,DATUM (residual only),energy_wh,-3.175044518048767,4.790855844968263,0,5,0.13959296174940083
+main/takeoff,components,DATUM + observer only,energy_wh,0.15799633205610775,0.2592852088841201,3,5,0.16593522654970624
+main/takeoff,components,DATUM + weights only,energy_wh,-3.2623455872551075,4.742648138684659,0,5,0.12876889592615984
+main/takeoff,components,Dense + observer + weights,energy_wh,-6.338021968481997,7.624516368856332,1,5,0.08221527329573498
+main/takeoff,components,GP-MPC,energy_wh,2.885589015196852,8.832383989667695,4,5,0.415667828142122
+main/takeoff,components,LQR,energy_wh,-25.119508430770782,8.832383989667695,0,5,0.0013912238502895335
+main/takeoff,components,Linear MPC,energy_wh,0.6430886611635416,8.832383989667695,4,5,0.8496617416691806
+main/takeoff,components,Linear MPC + MLP,energy_wh,-1.3409905983756274,13.308268220640896,2,5,0.7935288178244844
+main/takeoff,components,Offset-free MPC,energy_wh,3.4868905691947587,8.832383989667695,4,5,0.3345981706880972
+main/takeoff,components,Uncertainty-Aware MPC,energy_wh,1.121232868557189,8.832383989667695,4,5,0.7422821739543309
+main/takeoff,horizon_10,Dense + observer + weights,energy_wh,-3.656599720125932,6.354862744086019,0,5,0.18537869983732944
+main/takeoff,horizon_10,GP-MPC,energy_wh,-0.49319274615221503,0.9673176592778777,1,5,0.22982606170268435
+main/takeoff,horizon_10,LQR,energy_wh,-25.65775861889599,0.9673176592778777,0,5,2.0373368166340766e-07
+main/takeoff,horizon_10,Linear MPC,energy_wh,2.6655862726513844,0.9673176592778777,5,5,0.0015681567155818059
+main/takeoff,horizon_10,Linear MPC + MLP,energy_wh,-5.0450122405158755,5.491998391352142,1,5,0.06327359731586224
+main/takeoff,horizon_10,Offset-free MPC,energy_wh,2.0365641886093853,0.9673176592778777,5,5,0.004271329522034735
+main/takeoff,horizon_10,Uncertainty-Aware MPC,energy_wh,2.8976407306947776,0.9673176592778777,5,5,0.0011417060933829985
+main/takeoff,horizon_40,Dense + observer + weights,energy_wh,-16.58063187635203,17.34055002750604,1,5,0.056698647742774534
+main/takeoff,horizon_40,GP-MPC,energy_wh,2.9987715513233297,12.58959307265176,3,5,0.5445492919504472
+main/takeoff,horizon_40,LQR,energy_wh,-30.08244539548027,12.58959307265176,0,5,0.0026786222449232157
+main/takeoff,horizon_40,Linear MPC,energy_wh,8.285121377389423,12.58959307265176,3,5,0.14169415543314084
+main/takeoff,horizon_40,Linear MPC + MLP,energy_wh,-15.471807219264383,18.200242970880574,1,5,0.07764406860463938
+main/takeoff,horizon_40,Offset-free MPC,energy_wh,13.062658013486669,12.58959307265176,5,5,0.04497814489059142
+main/takeoff,horizon_40,Uncertainty-Aware MPC,energy_wh,8.280526648609111,12.58959307265176,3,5,0.14186095806385265
+main/takeoff,input_envelope,Dense + observer + weights,energy_wh,-3.107411162427739,7.540143933947829,1,5,0.31635220443480305
+main/takeoff,input_envelope,GP-MPC,energy_wh,-0.259070168408423,3.099436144929327,3,5,0.8278713090511373
+main/takeoff,input_envelope,LQR,energy_wh,-4.818354932716572,3.099436144929327,0,5,0.012484422968212743
+main/takeoff,input_envelope,Linear MPC,energy_wh,2.3904852430457324,3.099436144929327,4,5,0.09893503663441146
+main/takeoff,input_envelope,Linear MPC + MLP,energy_wh,-4.886677986215458,4.160284292571811,0,5,0.031045124950505296
+main/takeoff,input_envelope,Offset-free MPC,energy_wh,3.244521747052859,3.099436144929327,4,5,0.04383539076716609
+main/takeoff,input_envelope,Uncertainty-Aware MPC,energy_wh,2.3036381060536555,3.099436144929327,4,5,0.10801355461815085
+main/takeoff,input_jacobian,Dense + observer + weights,energy_wh,1.6577583384135828,10.903296604962303,3,5,0.6946269493591122
+main/takeoff,input_jacobian,GP-MPC,energy_wh,-17.357697445286583,8.991792249665583,0,5,0.005847762698966893
+main/takeoff,input_jacobian,LQR,energy_wh,-19.722975440098804,8.991792249665583,0,5,0.0036761639008282476
+main/takeoff,input_jacobian,Linear MPC,energy_wh,6.039621651835522,8.991792249665583,4,5,0.13563104322365638
+main/takeoff,input_jacobian,Linear MPC + MLP,energy_wh,3.8840337191056777,8.103888983902404,3,5,0.2540784430132575
+main/takeoff,input_jacobian,Offset-free MPC,energy_wh,8.883423559866738,8.991792249665583,5,5,0.0517464072783695
+main/takeoff,input_jacobian,Uncertainty-Aware MPC,energy_wh,6.517765859229169,8.991792249665583,4,5,0.11446867889402411
+main/takeoff,logged_wind,DATUM (exact NLP),energy_wh,0.3084351865135915,,1,1,
+main/takeoff,logged_wind,Dense + observer + weights,energy_wh,-6.338021968481997,7.624516368856332,1,5,0.08221527329573498
+main/takeoff,logged_wind,GP-MPC,energy_wh,2.885589015196852,8.832383989667695,4,5,0.415667828142122
+main/takeoff,logged_wind,LQR,energy_wh,-25.119508430770782,8.832383989667695,0,5,0.0013912238502895335
+main/takeoff,logged_wind,Linear MPC,energy_wh,0.6430886611635416,8.832383989667695,4,5,0.8496617416691806
+main/takeoff,logged_wind,Linear MPC + MLP,energy_wh,-1.3409905983756274,13.308268220640896,2,5,0.7935288178244844
+main/takeoff,logged_wind,Offset-free MPC,energy_wh,3.4868905691947587,8.832383989667695,4,5,0.3345981706880972
+main/takeoff,logged_wind,Uncertainty-Aware MPC,energy_wh,1.121232868557189,8.832383989667695,4,5,0.7422821739543309
+main/takeoff,mismatch_0.8,Dense + observer + weights,energy_wh,0.010670593894752755,9.312725157981909,3,5,0.9976140505152084
+main/takeoff,mismatch_0.8,GP-MPC,energy_wh,10.384245486816315,3.784485737232858,5,5,0.001593724924016484
+main/takeoff,mismatch_0.8,LQR,energy_wh,15.638336703667289,3.784485737232858,5,5,0.0003294412782657504
+main/takeoff,mismatch_0.8,Linear MPC,energy_wh,3.6109843203445395,3.784485737232858,4,5,0.05703192909996972
+main/takeoff,mismatch_0.8,Linear MPC + MLP,energy_wh,0.658653047375737,6.806584385162603,4,5,0.8014725739657985
+main/takeoff,mismatch_0.8,Offset-free MPC,energy_wh,3.76797864773683,3.784485737232858,4,5,0.05062405115902899
+main/takeoff,mismatch_0.8,Uncertainty-Aware MPC,energy_wh,3.4483561828399987,3.784485737232858,4,5,0.06467515071836843
+main/takeoff,mismatch_1.2,Dense + observer + weights,energy_wh,-5.6656352247694,10.909420509855728,1,5,0.2227854447193788
+main/takeoff,mismatch_1.2,GP-MPC,energy_wh,-2.710478006676574,8.14943100577312,2,5,0.40804105792084633
+main/takeoff,mismatch_1.2,LQR,energy_wh,-17.046394408804094,8.14943100577312,0,5,0.004373823481734922
+main/takeoff,mismatch_1.2,Linear MPC,energy_wh,2.1434109617101598,8.14943100577312,4,5,0.505710166439472
+main/takeoff,mismatch_1.2,Linear MPC + MLP,energy_wh,-4.950226997131589,9.394403644103027,2,5,0.2172969420862013
+main/takeoff,mismatch_1.2,Offset-free MPC,energy_wh,2.5614124217945076,8.14943100577312,4,5,0.43210628098672416
+main/takeoff,mismatch_1.2,Uncertainty-Aware MPC,energy_wh,1.9788912578113056,8.14943100577312,4,5,0.53714482990035
+main/takeoff,noise,Dense + observer + weights,energy_wh,-5.704485540882133,10.146178358542887,2,5,0.19354592240429927
+main/takeoff,noise,GP-MPC,energy_wh,6.378861912833733,12.16718083008775,4,5,0.21920655875041628
+main/takeoff,noise,LQR,energy_wh,-16.331477154500696,12.167180830087748,0,5,0.020355271596998188
+main/takeoff,noise,Linear MPC,energy_wh,0.2791200577524918,12.16718083008775,4,5,0.9522707483210845
+main/takeoff,noise,Linear MPC + MLP,energy_wh,-4.3533068891694935,14.391034349779375,1,5,0.44824464175339007
+main/takeoff,noise,Offset-free MPC,energy_wh,3.456669543698864,12.16718083008775,4,5,0.4743605954575305
+main/takeoff,noise,Uncertainty-Aware MPC,energy_wh,0.7597036375430392,12.16718083008775,4,5,0.8707893430981043
+main/takeoff,wind_0,Dense + observer + weights,energy_wh,-4.780902382474482,6.5837540389773475,1,5,0.1139952580087679
+main/takeoff,wind_0,GP-MPC,energy_wh,3.0291553096085067,6.5698581398956435,4,5,0.2696964112878203
+main/takeoff,wind_0,LQR,energy_wh,-23.843431765759785,6.5698581398956435,0,5,0.0005456982799160551
+main/takeoff,wind_0,Linear MPC,energy_wh,0.5315349845715659,6.5698581398956435,4,5,0.8332764284117499
+main/takeoff,wind_0,Linear MPC + MLP,energy_wh,-1.6888959418200258,12.107129131494458,1,5,0.7182567820805276
+main/takeoff,wind_0,Offset-free MPC,energy_wh,3.3121771734791863,6.5698581398956435,4,5,0.23417323225930942
+main/takeoff,wind_0,Uncertainty-Aware MPC,energy_wh,0.8553648770697478,6.5698581398956435,4,5,0.736025557845793
+main/takeoff,wind_10,Dense + observer + weights,energy_wh,-0.4196987222117656,8.364005633769835,3,5,0.8959306392955646
+main/takeoff,wind_10,GP-MPC,energy_wh,10.306986918963357,1.7497794889559193,5,5,8.181884337552009e-05
+main/takeoff,wind_10,LQR,energy_wh,16.330013768547392,1.7497794889559193,5,5,1.317898414962501e-05
+main/takeoff,wind_10,Linear MPC,energy_wh,2.329258030247023,1.7497794889559193,5,5,0.020909858761088893
+main/takeoff,wind_10,Linear MPC + MLP,energy_wh,-0.3180292671192376,8.494029947401094,3,5,0.9222093187890041
+main/takeoff,wind_10,Offset-free MPC,energy_wh,2.320719072459309,1.7497794889559193,5,5,0.021159742047133133
+main/takeoff,wind_10,Uncertainty-Aware MPC,energy_wh,2.283290145771983,1.7497794889559193,5,5,0.022298028054043684
+main/takeoff,wind_15,Dense + observer + weights,energy_wh,0.4101994368570267,8.634751368429297,4,5,0.9014342856951313
+main/takeoff,wind_15,GP-MPC,energy_wh,14.480703888593307,1.7490931408875545,5,5,2.1224035477874184e-05
+main/takeoff,wind_15,LQR,energy_wh,16.887407919556278,1.7490931408875545,5,5,1.151267386743922e-05
+main/takeoff,wind_15,Linear MPC,energy_wh,3.471218629570264,1.7490931408875547,5,5,0.005293022243964642
+main/takeoff,wind_15,Linear MPC + MLP,energy_wh,-0.7512429783062309,6.80528750870497,3,5,0.7745194487569984
+main/takeoff,wind_15,Offset-free MPC,energy_wh,2.906039051148686,1.7490931408875547,5,5,0.009933678529319525
+main/takeoff,wind_15,Uncertainty-Aware MPC,energy_wh,3.305218569833106,1.7490931408875547,5,5,0.006311885427385621
+main/takeoff,wind_5,Dense + observer + weights,energy_wh,-2.5831527212612704,7.479194588698694,2,5,0.3918998529913543
+main/takeoff,wind_5,GP-MPC,energy_wh,9.378720595903268,2.133371574661705,5,5,0.00025864154962327337
+main/takeoff,wind_5,LQR,energy_wh,14.93776201241314,2.133371574661705,5,5,4.127589468155827e-05
+main/takeoff,wind_5,Linear MPC,energy_wh,2.139617056941937,2.133371574661705,5,5,0.04958615027485971
+main/takeoff,wind_5,Linear MPC + MLP,energy_wh,-0.28781032759957625,9.862787252451604,1,5,0.9393174600374243
+main/takeoff,wind_5,Offset-free MPC,energy_wh,3.1075949245007806,2.133371574661705,5,5,0.015548253803531005
+main/takeoff,wind_5,Uncertainty-Aware MPC,energy_wh,2.236829800694622,2.133371574661705,5,5,0.0436305598189646
+main/takeoff,wind_preview,Dense + observer + weights,energy_wh,-4.698784647307432,7.868723505386046,1,5,0.17266818574720644
+main/takeoff,wind_preview,GP-MPC,energy_wh,3.701796631813079,8.806514302640712,4,5,0.30801026252856356
+main/takeoff,wind_preview,LQR,energy_wh,-25.03342659226841,8.806514302640714,0,5,0.0013938660574579706
+main/takeoff,wind_preview,Linear MPC,energy_wh,0.7291704996659163,8.806514302640712,4,5,0.829457182608884
+main/takeoff,wind_preview,Linear MPC + MLP,energy_wh,-3.365203433198954,13.828871316043974,1,5,0.5363170982004211
+main/takeoff,wind_preview,Offset-free MPC,energy_wh,3.572972407697134,8.806514302640712,4,5,0.322977516153054
+main/takeoff,wind_preview,Uncertainty-Aware MPC,energy_wh,1.2073147070595638,8.806514302640712,4,5,0.7228269983001879

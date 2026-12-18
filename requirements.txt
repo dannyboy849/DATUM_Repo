@@ -1,0 +1,35 @@
+# core (imported by DATUM.py, experiments.py, src/, scripts/, tests/) - versions tested on python 3.12
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+casadi>=3.6
+do-mpc[full]>=5.0
+optuna>=4.0
+joblib
+matplotlib
+plotly
+tqdm
+pyyaml
+
+# dev
+pytest
+
+# optional: only used by scripts in debugging/ and older notebooks
+# tensorflow
+# torch
+# gpytorch
+# bokeh
+# jinja2
+# jupyter
+# pyfftw
+# pylint
+# pyulog>=1.0.0
+# requests
+# simplekml
+# smopy
+# pycryptodome
+# skl2onnx
+# onnx
+# pulp
+pymavlink==2.4.49        # sitl closed loop (sitl/, src/simulation/sitl_plant.py)

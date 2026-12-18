@@ -1,0 +1,31 @@
+# --------------------------------------------------
+# ── dataset / feature settings ────────────────────
+# --------------------------------------------------
+# MPC inputs are NOT listed here: they come from the vehicle profile (src/utils/vehicle.py)
+
+train_file: VTOL_2026_v1.csv     # flight 1: controllers learn from this
+test_file:  VTOL_2026_v2.csv     # flight 2: test maneuvers and evaluation plant (model.split_mode: cross_flight)
+
+output_vars:             # state vector (order matters: Q_weights and state_error_bounds in mpc.yaml follow it)
+  - bar_alt              # idx 0   altitude
+  - bar_cr               # idx 1   climb rate
+  - x_speed              # idx 2   NORTH ground velocity (NED)
+  - y_speed              # idx 3   EAST ground velocity (NED)
+  - z_speed              # idx 4   DOWN ground velocity (NED)
+  - att_act_pitch        # idx 5
+  - att_act_roll         # idx 6
+  - yaw_sin              # idx 7
+  - yaw_cos              # idx 8
+  - north_pos            # idx 9   GPS (5 Hz, interpolated to 10 Hz)
+  - east_pos             # idx 10
+
+aux_vars:                # exogenous context as residual-network features
+  - windSpeed
+  - wind_x
+  - wind_y
+  - windStrength_idx
+  - bat_volt
+  - bat_cur
+  - flight_phase
+
+time_col: time_ms        # the column is in seconds (0.1 steps) despite the name

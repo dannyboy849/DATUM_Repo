@@ -1,0 +1,32 @@
+# --------------------------------------------------
+# ── residual-model training and state selection ───
+# --------------------------------------------------
+
+force_retrain: false        # true = ignore the model cache (it also auto-invalidates when data/code/config change)
+gp_baseline:   true         # train the gp-mpc baseline (same features / states as datum)
+gp_points:     600          # gp training points (exact gp scales as n^3)
+
+optuna:
+  n_trials: 50
+  direction: minimize
+
+# ── split (data-driven, see src/utils/segments.py) ──
+test_maneuver: takeoff      # held-out maneuver: takeoff | landing
+split_mode: cross_flight   # cross_flight: train on flight 1, test + plant on flight 2 | single_log: both from train_file
+test_len:      600          # held-out window [samples]
+cruise_stride: 3            # cruise rows are strided so lift-active rows are not drowned out
+
+# ── NN inputs ──
+drop_features: [north_pos, east_pos, dT, bat_cur, bat_volt]   # absolute position / constant / log-only signals
+
+# ── state-selection gate (open-loop multi-step) ──
+gate_mode:   multistep      # multistep | onestep (diagnostic table is always printed)
+gate_h:      10             # horizon [samples] = 1 s
+gate_gain:   0.10           # minimum improvement in skill-vs-persistence for a state to get a residual
+gate_margin: 0.05           # minimum relative RMSE reduction
+# gate_need: 0.15           # optional: additionally require nominal skill below this value
+selection_rule: gate        # gate | largest_error | poor_skill | physical | random | all (selection-rule comparison)
+selection_seed: 0           # random rule: which draw
+selection_skill_max: 0.5    # poor_skill rule: correct every state whose nominal 1-s skill is below this
+
+residual_gate_tol_delta: 0.30   # one-step increment-NRMSE diagnostic threshold (not used by the multistep gate)

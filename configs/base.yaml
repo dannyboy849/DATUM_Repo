@@ -1,0 +1,25 @@
+# ── global/shared settings ──────────────────────────────────────────────────
+project: drone_mpc
+
+paths:
+  data_processed: data/processed/
+  outputs:        outputs/
+  models:         outputs/models/
+  logs:           outputs/logs/
+  plots:          outputs/plots/
+  metrics_out:    outputs/logs/metrics.json
+
+  # artifacts written by the pipeline
+  mpc_bundle:        outputs/models/drone_dynamics_best_model.pkl
+  best_mlp_model:    outputs/models/drone_mlp_best_model.pkl
+  feature_list:      outputs/models/feature_list.pkl
+  feature_scaler:    outputs/models/feature_scaler.pkl
+  target_scaler:     outputs/models/target_scaler.pkl
+  residual_model:    outputs/models/residual_model.pkl
+
+
+seed: 42
+plant_seed: 42       # evaluation plant seed, fixed across training seeds so every seed flies the same plant
+device: gpu          # you can choose cpu or gpu (i may add user-selection option for cpu or gpu later)
+warnings_filter: ignore
+# px4_vehicle_filter: quadcopter   # only load quad logs for quad training
